@@ -56,6 +56,8 @@ If the evaluation reports a checksum mismatch after checkout, restore the frozen
 
 The reference platform was Windows 11 with Python 3.11 and NumPy 1.24.3. Candidate information gains can differ at floating-point tie thresholds. The Linux review reproduced the primary contrast and found a precision-10 contrast of 0.0153 versus 0.0142 on Windows. At precisions 0.1 and 10, a few query orders can differ. The comparison uses an absolute tolerance of 0.005 for those two mean contrasts and 0.000001 for the primary numerical summary and full-budget metrics. Seed quantiles describe variation in query order for this fixed set of judgments.
 
+`paper_assets.py` reads the replay tables in `results/study/` by default. The one-command check builds the same assets from a fresh replay and uses the archived reference-platform sensitivity contrasts in the paper. Some intermediate, per-scene accuracy summaries may differ between fresh and historical fits. The frozen scoring rule gives half credit to a probability exactly equal to 0.5.
+
 ## Start a comparison session
 
 Run `python label_app.py serve --open-browser` and use the page at http://127.0.0.1:8329/ in your regular browser. Leave the process running while you label. The server listens on this computer only. Pilot, learning, and test choices are in distinct SQLite files in the `judgments` folder. Keep that folder to resume. Pilot feedback and changes determine when the main session opens. The frozen schedule specified a one-hour wait for repeats. At the participant's request, repeats opened early after the first pass. The release change is recorded in `protocol/main-ready.json`.

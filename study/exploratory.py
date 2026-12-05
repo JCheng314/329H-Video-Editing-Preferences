@@ -101,7 +101,8 @@ def plot_choice_shift(rates_by_split, path):
             ax.annotate(f"{rates[name][0]}/{rates[name][1]}", (bar.get_x() + bar.get_width() / 2, bar.get_height()),
                         xytext=(0, 2), textcoords="offset points", ha="center", va="bottom", fontsize=7.5, color="#191919")
     ax.axhline(0.5, color="#666666", linestyle="--", linewidth=0.8, zorder=1)
-    ax.set_xticks(positions, names, fontsize=8.5)
+    labels = ["Instrumental music" if bit == 1 else name for name, bit in FACTOR_BITS]
+    ax.set_xticks(positions, labels, fontsize=8.5)
     ax.set_ylim(0, 1.08)
     ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0], ["0%", "25%", "50%", "75%", "100%"], fontsize=8)
     ax.set_ylabel("Chose the +1 level", fontsize=8.5)
