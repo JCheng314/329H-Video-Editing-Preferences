@@ -154,11 +154,13 @@ The interface allowed seeking and speed changes. Playing both 12-second clips in
 
 \subsection{From predicting pairs to recommending a final edit}
 
-The fitted model assigns higher utility to the slow recipe, vivid color, and location sound separately. Because all eight combinations are available in every scene, choosing the favored level of each factor always returns the same top edit. Even the small positive saturation weight is enough to select vivid. Two query policies can agree on this recommendation while assigning quite different probabilities to the pairwise choices, because the signs determine the best settings while the magnitudes affect the predicted probabilities. The present study measured probabilities on specified pairs. It did not observe whether I would accept the highest-ranked version from a menu of all eight.
+All eight combinations are available in every scene, so the fitted weights always rank the slow, vivid edit with location sound first. Even the small positive saturation weight selects vivid. Two policies can recommend the same edit yet assign different choice probabilities because the signs of the weights determine the top edit and their magnitudes affect the probabilities. The pairwise task leaves open which of all eight edits I would choose.
 
 \section{Conclusion}
 
-In this replay, choosing queries for their information about three shared weights did little to improve predictions. Location sound was chosen more often in the learning scenes, while music was chosen in three quarters of the eligible held-out pairs. The study protocol and archived judgments make it possible to test new query rules against that same transfer problem.
+\textbf{Contributions.} I released a protocol for eliciting video-editing preferences and 156 pairwise judgments. The accompanying code compares query policies at equal budgets using the same answers and measures transfer to new footage.
+
+\textbf{Implications.} Training accuracy of \ExploreStat{trainAcc}\% fell to \PaperFullAccuracy{} on unseen scenes, showing why personalized editing models need evaluation on held-out footage. Random sampling covered $\PaperStat{directionsR24}$ of nine feature directions on average in 24 queries, leaving little scope for active selection to gain from broader coverage.
 
 \section{Future Work}\label{sec:future-work}
 
