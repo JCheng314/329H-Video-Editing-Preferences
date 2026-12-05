@@ -1,0 +1,542 @@
+[
+  {
+    "id": "acadia-rocky-shore",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 7401706,
+        "sha256": "7a3e5630f23e75f354152a801b660d8e15206e14515bef67ebc491e5c99f8b75"
+      },
+      {
+        "variant": 1,
+        "bytes": 7402733,
+        "sha256": "b35e79803048f189761a2cb1935755c659f5ca99cc39497d520363e481d17b84"
+      },
+      {
+        "variant": 2,
+        "bytes": 7500466,
+        "sha256": "8c1555bbebc5b1f529dbaf09a9e97611c922b682df492edd24b22bd6238d5370"
+      },
+      {
+        "variant": 3,
+        "bytes": 7501493,
+        "sha256": "ff381d201d9afdd3136d3996208c3bde8e1a6067b284f1f9ef1a45df90f38ba4"
+      },
+      {
+        "variant": 4,
+        "bytes": 6647835,
+        "sha256": "2f9fda7c9274962a579a49109cc1759b34592cbfc8f743785fa994c5e4b92e30"
+      },
+      {
+        "variant": 5,
+        "bytes": 6648862,
+        "sha256": "acd927bf2da784a99b3f5ebe6fe14284406bdc895870f103523af02bbfbac850"
+      },
+      {
+        "variant": 6,
+        "bytes": 6776614,
+        "sha256": "762db27413c3d9c7b419678a9bfd0d8f4f3a2d812c10fb35ad4e75e7c83df9a0"
+      },
+      {
+        "variant": 7,
+        "bytes": 6777641,
+        "sha256": "9d5722c8c8606b3dde5f2816020384bf302487341f1850cdcb973cfb7f746033"
+      }
+    ]
+  },
+  {
+    "id": "grand-canyon-bright-angel-montage",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 5306129,
+        "sha256": "4f240b3166cd3f55a4fce9db54cd50469ba5e6e869f96e1f77c3bccf400ae447"
+      },
+      {
+        "variant": 1,
+        "bytes": 5306397,
+        "sha256": "5469c666f665287e610f89811906750a736ab60426dbb3f70346ba391b5f7923"
+      },
+      {
+        "variant": 2,
+        "bytes": 5371142,
+        "sha256": "2bf870fe737519488fc52e3e38795cdb5d4a7165371903e2f37d0d2eeb2e45a0"
+      },
+      {
+        "variant": 3,
+        "bytes": 5371410,
+        "sha256": "0704fd1a30178237706449563ae7a3349bc6633abca6142d5f44a1d4977152c8"
+      },
+      {
+        "variant": 4,
+        "bytes": 7531938,
+        "sha256": "7846b849c9bd56b3475d3534cbaafc4943f50cd9700a8f016d8d943e8f4c3304"
+      },
+      {
+        "variant": 5,
+        "bytes": 7532206,
+        "sha256": "32e95702f96f60d661375c0707d26e5e8756816abb3afeec70a8f1c0321db439"
+      },
+      {
+        "variant": 6,
+        "bytes": 7633550,
+        "sha256": "e689e8d6d7f751ec7acc167738f59063615f0d530d0038d8a29261c21582a4fd"
+      },
+      {
+        "variant": 7,
+        "bytes": 7633818,
+        "sha256": "039aec32de2ce6359fc6018828f18316b2c2d9da5c66f5784851e7f002e0ff4f"
+      }
+    ]
+  },
+  {
+    "id": "kilauea-lower-east-rift",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 13978890,
+        "sha256": "f594aa6ebf5c0dbb72032a224ce7c1373d62919be0bdbbda97167a5ab824572b"
+      },
+      {
+        "variant": 1,
+        "bytes": 13979345,
+        "sha256": "c4099941901a7226c0d82b6cdb438c17bb19a5f6ce2fda7acf3b8a4dafc48dae"
+      },
+      {
+        "variant": 2,
+        "bytes": 14937798,
+        "sha256": "7643c5ebcdb4db1ba82331a95d9ced7beacf4cd326355f09a51d7eba2d013c02"
+      },
+      {
+        "variant": 3,
+        "bytes": 14938253,
+        "sha256": "73ed38abbce5110a9f61e25d28b77222fcfe18d075344948375397e84d743223"
+      },
+      {
+        "variant": 4,
+        "bytes": 7789398,
+        "sha256": "ba698e1377b348fdd984dc204992cce240e840583d48344131a9ad07dfa56d7f"
+      },
+      {
+        "variant": 5,
+        "bytes": 7789853,
+        "sha256": "04b0981713d5c4a3eccc465bcf707e970743db5e7024712edda68311888f314b"
+      },
+      {
+        "variant": 6,
+        "bytes": 8339463,
+        "sha256": "a413d4bf187d86ae0a60f0b91c354cc68815ca637f3a05225a1001724648137e"
+      },
+      {
+        "variant": 7,
+        "bytes": 8339918,
+        "sha256": "9565d48825c3c078bf82aaac31b7c1765024ac4091aa314f9022f18d3d1466b9"
+      }
+    ]
+  },
+  {
+    "id": "pictured-rocks-lake-superior",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 4442827,
+        "sha256": "4fca0e05ba88c7701121a55c6b48f26b45614ebcdcb6211429bdb573522db4f0"
+      },
+      {
+        "variant": 1,
+        "bytes": 4442393,
+        "sha256": "0a25992e3d7cfbb898d926683ecd3b6301d45295f70390650e6f282f0fe6ff7a"
+      },
+      {
+        "variant": 2,
+        "bytes": 4460627,
+        "sha256": "7c56e9d0ecd9d546122a35911696f1444323e50eceb94dbb9e478c57e991e378"
+      },
+      {
+        "variant": 3,
+        "bytes": 4460193,
+        "sha256": "b720978920dce90a7b719604c05319f84404206914fb4889851ec1446d4a66f9"
+      },
+      {
+        "variant": 4,
+        "bytes": 4506954,
+        "sha256": "e782affd920e3bd50f1454afe86c3ff66ffa183c9fbcea275d75bc87d494bcd1"
+      },
+      {
+        "variant": 5,
+        "bytes": 4506520,
+        "sha256": "d7ff1bb6ead1b4a399622f6ed3bc4594f61cff7210c904fd73359bdd2a5c946c"
+      },
+      {
+        "variant": 6,
+        "bytes": 4531788,
+        "sha256": "9bfa7bedabec04f80ed46177519be9ed3159e249a27c3cfbe32075c769804ed5"
+      },
+      {
+        "variant": 7,
+        "bytes": 4531354,
+        "sha256": "746a6b83bc5ab006372aa886d6afd10a8f0838717b04a8a7fffbef5723c0e22c"
+      }
+    ]
+  },
+  {
+    "id": "redwood-prairie-creek-flow",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 9212612,
+        "sha256": "adc0ac8f66c7e3df520d299b61bcd378138bf676ecb8660121d6c87d11fe6c28"
+      },
+      {
+        "variant": 1,
+        "bytes": 9213241,
+        "sha256": "20c1824d470eb378fa26cab9c708028a31db99570878809bbe6ce1445f50b3a4"
+      },
+      {
+        "variant": 2,
+        "bytes": 9370875,
+        "sha256": "71cce8e8d030d14773f54012ae54df4ce355ee27c58f2f22f00353afec5c7d05"
+      },
+      {
+        "variant": 3,
+        "bytes": 9371504,
+        "sha256": "490b1e42c2280ba42720a231bca353c3ccc839b057d3e6291663ecb5ed0bb0b0"
+      },
+      {
+        "variant": 4,
+        "bytes": 8992523,
+        "sha256": "76e71e4d4ef7dd669731304ce0545540da578e3d1dc44cbb8d074ba6aa21b748"
+      },
+      {
+        "variant": 5,
+        "bytes": 8993152,
+        "sha256": "97d2e42e2512d98c56a7e7e25669883909a014f9f9da65ff56164195a2e14694"
+      },
+      {
+        "variant": 6,
+        "bytes": 9192763,
+        "sha256": "595916cc55d82132199350b9bad3cb301b6ae542247aee7e275e94ba35139e55"
+      },
+      {
+        "variant": 7,
+        "bytes": 9193392,
+        "sha256": "ca247c63df76b40b7ff11255dae3c4118f5e6a4294987f32d17f523dd338df9a"
+      }
+    ]
+  },
+  {
+    "id": "redwood-prairie-creek-to-canopy",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 9395735,
+        "sha256": "a89077cde0ec4fb3365123a97a59ee66a0675c6f67a597dca5b5dfb6d2e96cdb"
+      },
+      {
+        "variant": 1,
+        "bytes": 9395678,
+        "sha256": "c77695a3ff957952aa483a09eedea94ce61fdf8b8b094de2196b317d8e57a222"
+      },
+      {
+        "variant": 2,
+        "bytes": 9574652,
+        "sha256": "6dcb9067b355e0b8d18f34f9b33aac66b5c2a21f485ed3de7055fcd46ad470b6"
+      },
+      {
+        "variant": 3,
+        "bytes": 9574595,
+        "sha256": "87eb77fb37476754c69bf9e64c8feeaf0ca808727bad0b2f7a439fd54e59a610"
+      },
+      {
+        "variant": 4,
+        "bytes": 8408549,
+        "sha256": "15af78e9813eba8665706a4dedf948fe194d6305b798836b9b22a53b4eec4e9a"
+      },
+      {
+        "variant": 5,
+        "bytes": 8408492,
+        "sha256": "14c1e981b0b0ee44348ebfdee359fd6e44cb562f75c83b0947e43a2e83b2fd88"
+      },
+      {
+        "variant": 6,
+        "bytes": 8623905,
+        "sha256": "a4875edb815d645261880e2dced697654a0f0e8186510c1e0776722acdd3e88d"
+      },
+      {
+        "variant": 7,
+        "bytes": 8623848,
+        "sha256": "03605bede562dd67ea66b005a2c725b8af626c3c85d492fa3c98e5373c687384"
+      }
+    ]
+  },
+  {
+    "id": "redwood-prairie-logjams",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 7689815,
+        "sha256": "97f83721ed66ad3c80161f4c97da0ed003b80304c7084b6b5bebf39cfa22b990"
+      },
+      {
+        "variant": 1,
+        "bytes": 7690974,
+        "sha256": "7aebce976f32369944c99ff3e848c7831cd47185725191723f54a0ebafbf6208"
+      },
+      {
+        "variant": 2,
+        "bytes": 7849535,
+        "sha256": "dd86d23406f599a4e2bc6a6078ef2f1cd043ab7c1283a8712036a13c327902da"
+      },
+      {
+        "variant": 3,
+        "bytes": 7850694,
+        "sha256": "f9df6e699fa556998731c1bb56ace7e92176a2f7acb139c6657eb31242711a67"
+      },
+      {
+        "variant": 4,
+        "bytes": 8403267,
+        "sha256": "5205b280c22d7c3341a87ccf10d3b7851e1e8a14f1b6c620aad07bc047beced3"
+      },
+      {
+        "variant": 5,
+        "bytes": 8404426,
+        "sha256": "1f0965b0b4b1f39c4b67ac816930ee35e33a187a630196f1819144c6a0a5f765"
+      },
+      {
+        "variant": 6,
+        "bytes": 8612109,
+        "sha256": "06815ded86dcee884c6f2778ebe59809cc32c189d83a16e355802e17fe5f5f6b"
+      },
+      {
+        "variant": 7,
+        "bytes": 8613268,
+        "sha256": "c1f0bed0f3254f15e02f94819d9c519b293e651331050978677c8d74b4757ef5"
+      }
+    ]
+  },
+  {
+    "id": "redwood-revelation-trail-canopy",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 5608224,
+        "sha256": "897f0a6b3b52f1eb70afa8e42cc1f5f96b9e0a0656e1839460a9817e7f20b495"
+      },
+      {
+        "variant": 1,
+        "bytes": 5607866,
+        "sha256": "d1cae21f74b4ace5ec100ee8a398b66361aee2382b5cebb44290d96ca7414fc7"
+      },
+      {
+        "variant": 2,
+        "bytes": 5810635,
+        "sha256": "539c8377dbbe47f5d12931f9b29d649ef947c846b6e6765094dea809540d9e08"
+      },
+      {
+        "variant": 3,
+        "bytes": 5810277,
+        "sha256": "a9c390b80e00d7b0f91d2488cd62315710063a95390db9d7c91f7395c6066d5e"
+      },
+      {
+        "variant": 4,
+        "bytes": 7078561,
+        "sha256": "8ef980f70c337e1f346edc77cb931fc21269b6d71b77bd929167f22f3eb04217"
+      },
+      {
+        "variant": 5,
+        "bytes": 7078203,
+        "sha256": "66ab2dbca2f302a924e3a293050802646929e3c9e23a8cc993deca0be41d2d70"
+      },
+      {
+        "variant": 6,
+        "bytes": 7285779,
+        "sha256": "0de61b28196636760643c606a87925eadd67731a2fd84f284e687b7a0328a92a"
+      },
+      {
+        "variant": 7,
+        "bytes": 7285421,
+        "sha256": "ba320c4146ae197e58136d7b175f0990434aec97ca0d67bdfa6fe8d3ef64910e"
+      }
+    ]
+  },
+  {
+    "id": "yellowstone-floodwater",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 6898712,
+        "sha256": "bc1922ad01bfbd1e045bdd94a469a20b532f34cb32e637838f4518f46bfb49d7"
+      },
+      {
+        "variant": 1,
+        "bytes": 6898690,
+        "sha256": "134ddd9a0dc8225fecde3ddcffe6dae0aebbd1977b1c45a1cde9a6de9653e1dd"
+      },
+      {
+        "variant": 2,
+        "bytes": 7019288,
+        "sha256": "46205f2183a8f27c100e5fd523950f7b5170188e41e25249abb36520a564ea57"
+      },
+      {
+        "variant": 3,
+        "bytes": 7019266,
+        "sha256": "7efd97fe262cb3e1117996909982c6d06001941dceb3e7c28051ca2caeb409e4"
+      },
+      {
+        "variant": 4,
+        "bytes": 11900027,
+        "sha256": "aa12fe1afb21dbf2989592da99268c1545adac50ef29e84bf6870c30a1af5a35"
+      },
+      {
+        "variant": 5,
+        "bytes": 11900005,
+        "sha256": "14544d86db3032e0c2f82054ce069e6378ad435b0f54cdc389b58596cc5bf71d"
+      },
+      {
+        "variant": 6,
+        "bytes": 11995428,
+        "sha256": "6edf7c1de3486fe7068015e979e04b1c6b6603d9cbac9f39dfa4c6df2ddb2448"
+      },
+      {
+        "variant": 7,
+        "bytes": 11995406,
+        "sha256": "7aa86afded65529b6203bf600bad2a5d7d9d6ad97adcb0289c537529db54bd28"
+      }
+    ]
+  },
+  {
+    "id": "yellowstone-lower-geyser-basin",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 5299935,
+        "sha256": "467ae567905abc79cad78a6741b6656325a7a520cbba1b0dbe91bc47f710f46c"
+      },
+      {
+        "variant": 1,
+        "bytes": 5302192,
+        "sha256": "2ce413ecfbab39ba98cb8063c3e69064a3eb9183e2aeaa36ea157e8807e589b4"
+      },
+      {
+        "variant": 2,
+        "bytes": 5514323,
+        "sha256": "272400840496ed24743565a539572cfe243c681ba612fee4c8d2b3a913d44782"
+      },
+      {
+        "variant": 3,
+        "bytes": 5516580,
+        "sha256": "204952e93975c728ee09fb3609339ba415b1f0a418deaccd04869db3c316746a"
+      },
+      {
+        "variant": 4,
+        "bytes": 4401193,
+        "sha256": "155f8d28e5b617ba00a33787d8823afad5b080f655c6fc95a9093083c77c7f12"
+      },
+      {
+        "variant": 5,
+        "bytes": 4403450,
+        "sha256": "4502b6565fc5e45bbee5dc6542468cc2bb6f215573c16b4d43825209bf8742d0"
+      },
+      {
+        "variant": 6,
+        "bytes": 4575495,
+        "sha256": "bcb7ce03e8d692fd36f1b283ff32843f8482c73603652db838315288e509ddc7"
+      },
+      {
+        "variant": 7,
+        "bytes": 4577752,
+        "sha256": "056b7a8fe04ed1621cb4147c93c7fe80f0d2637f654f88b368d5388feb3e85cb"
+      }
+    ]
+  },
+  {
+    "id": "yellowstone-morning-fog",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 1695578,
+        "sha256": "55af01790d77167ff382953295dc044424ba0df16008262b0e8f1e7b3ad23c7d"
+      },
+      {
+        "variant": 1,
+        "bytes": 1695958,
+        "sha256": "1e239adb6dc352bf14b52baa5419729c9eed5e2f18b2b64167a1b908720f19f4"
+      },
+      {
+        "variant": 2,
+        "bytes": 1752383,
+        "sha256": "8986db499cf545c0abeea6aedb14633b00fafb033abe40b4b78d7dec07f40522"
+      },
+      {
+        "variant": 3,
+        "bytes": 1752763,
+        "sha256": "4ce567507f8f6344b75bfabcb5d9486f79cd1d7dcb2d5660689fa349f326f9d9"
+      },
+      {
+        "variant": 4,
+        "bytes": 1697325,
+        "sha256": "a179c465ffdcaf4e0d1f907aa0985f999de2a02e321e3de43d90e5e9c9fc756a"
+      },
+      {
+        "variant": 5,
+        "bytes": 1697705,
+        "sha256": "b10eae816d12f12f0cfefb4a4a3e9cc3022262462098975db7d91f5587053a61"
+      },
+      {
+        "variant": 6,
+        "bytes": 1746953,
+        "sha256": "2a91249a561c92f0e160dd78209b105790896faff02170879f529cb5a4ec8df7"
+      },
+      {
+        "variant": 7,
+        "bytes": 1747333,
+        "sha256": "90c66e5e0f9f492ffd64b8f5fdc490f44b03942c5e515fa641ac7bcc500d180d"
+      }
+    ]
+  },
+  {
+    "id": "yosemite-waterfalls",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 6646717,
+        "sha256": "4aa4c55c90867928e5599c6cdbbf152ab55e2102a545836185e4f851637e5ec4"
+      },
+      {
+        "variant": 1,
+        "bytes": 6646721,
+        "sha256": "bcb46f9cd79a2e06e3a1a96e59dbe4a2a471cdc918fb8229a7dac5738eae031c"
+      },
+      {
+        "variant": 2,
+        "bytes": 6786542,
+        "sha256": "098e3190261963f9672b8ed9dae1cc105425dd0d55068892050bbce043b3354e"
+      },
+      {
+        "variant": 3,
+        "bytes": 6786546,
+        "sha256": "ac05e684ef2b1f2cc84b334a3dfd2253cf8ca0222a250cc4f98742ddb60cf9c2"
+      },
+      {
+        "variant": 4,
+        "bytes": 6290622,
+        "sha256": "57f53da54da30a334d82aa850e96b6be43911099c371c6100110f7d729832c91"
+      },
+      {
+        "variant": 5,
+        "bytes": 6290626,
+        "sha256": "f63f75139c7193cd5c25b54abad791d2daea87d4b82f2797efb3aff51197150d"
+      },
+      {
+        "variant": 6,
+        "bytes": 6408817,
+        "sha256": "9190ddf52453a035c42f5c5ce38f792c4ec0f43c40669f733ae761f8ee095ed3"
+      },
+      {
+        "variant": 7,
+        "bytes": 6408821,
+        "sha256": "ba764940d0aa3878b90a82f1ff5219017787a2c33912de84ab3248f5f6145a51"
+      }
+    ]
+  }
+]

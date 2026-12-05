@@ -1,0 +1,172 @@
+{
+  "study_design": "71625a94f7cd7a7faf0e9e65769b2fcaa6e58ebd1592e9418c7d056ca9acfc50",
+  "synthetic": true,
+  "pool_n": 96,
+  "test_n": 48,
+  "test_scene_n": 4,
+  "seeds": 50,
+  "budgets": [
+    6,
+    12,
+    24,
+    48,
+    72,
+    96
+  ],
+  "baseline_log_loss": 0.6931471805599453,
+  "baseline_accuracy": 0.5,
+  "full_budget_equal": true,
+  "runtime_s": 140.2255337999668,
+  "sensitivity": [
+    {
+      "precision": 1.0,
+      "random_minus_d_optimal": -0.011412517277993412,
+      "seed_contrast_10th_90th": [
+        -0.0787093306164993,
+        0.0539528061998494
+      ],
+      "full_log_loss": 0.5822281926392397,
+      "full_accuracy": 0.6875,
+      "weights": {
+        "Pacing": {
+          "weight": 0.462194384625937,
+          "laplace_sd": 0.16190642428996557
+        },
+        "Saturation": {
+          "weight": -0.4158772137470355,
+          "laplace_sd": 0.15994249799428195
+        },
+        "Music": {
+          "weight": 0.23243532870052228,
+          "laplace_sd": 0.15491142851581333
+        }
+      },
+      "illustrative_failures": [
+        {
+          "trial_id": "trial-19cb7a353f6d8684",
+          "scene": "synthetic-07",
+          "choice_a": 1,
+          "probability_a_96": 0.19952601148407928,
+          "random_probability_a_24": 0.23699916181710612,
+          "d_optimal_probability_a_24": 0.23196435418099945
+        },
+        {
+          "trial_id": "trial-619d71aea5f15e1e",
+          "scene": "synthetic-04",
+          "choice_a": 0,
+          "probability_a_96": 0.7852664424431979,
+          "random_probability_a_24": 0.7404152547791238,
+          "d_optimal_probability_a_24": 0.8314055149183733
+        },
+        {
+          "trial_id": "trial-530abdcacf160727",
+          "scene": "synthetic-07",
+          "choice_a": 1,
+          "probability_a_96": 0.28406449690895463,
+          "random_probability_a_24": 0.29250920053198237,
+          "d_optimal_probability_a_24": 0.2998521573143789
+        }
+      ]
+    },
+    {
+      "precision": 0.1,
+      "random_minus_d_optimal": -0.14764865745011757,
+      "seed_contrast_10th_90th": [
+        -0.39021069899569966,
+        0.03232170898203407
+      ],
+      "full_log_loss": 0.5817132265725259,
+      "full_accuracy": 0.6875,
+      "weights": {
+        "Pacing": {
+          "weight": 0.4749226940907754,
+          "laplace_sd": 0.16492650377961773
+        },
+        "Saturation": {
+          "weight": -0.4273198809634038,
+          "laplace_sd": 0.16277579048949442
+        },
+        "Music": {
+          "weight": 0.23899834406020504,
+          "laplace_sd": 0.15729387577866666
+        }
+      },
+      "illustrative_failures": [
+        {
+          "trial_id": "trial-19cb7a353f6d8684",
+          "scene": "synthetic-07",
+          "choice_a": 1,
+          "probability_a_96": 0.1934351364307731,
+          "random_probability_a_24": 0.2151623469873647,
+          "d_optimal_probability_a_24": 0.1896654596574842
+        },
+        {
+          "trial_id": "trial-619d71aea5f15e1e",
+          "scene": "synthetic-04",
+          "choice_a": 0,
+          "probability_a_96": 0.7912764001459968,
+          "random_probability_a_24": 0.7607161925453763,
+          "d_optimal_probability_a_24": 0.8326044591319297
+        },
+        {
+          "trial_id": "trial-530abdcacf160727",
+          "scene": "synthetic-07",
+          "choice_a": 1,
+          "probability_a_96": 0.27891591672576355,
+          "random_probability_a_24": 0.26850871054931735,
+          "d_optimal_probability_a_24": 0.2357377556497412
+        }
+      ]
+    },
+    {
+      "precision": 10.0,
+      "random_minus_d_optimal": 0.0029258274637270552,
+      "seed_contrast_10th_90th": [
+        -0.021017161449761308,
+        0.032838348692634536
+      ],
+      "full_log_loss": 0.5894684993583704,
+      "full_accuracy": 0.6875,
+      "weights": {
+        "Pacing": {
+          "weight": 0.3698590712092049,
+          "laplace_sd": 0.14070129539103624
+        },
+        "Saturation": {
+          "weight": -0.33284006184335657,
+          "laplace_sd": 0.13977017113823403
+        },
+        "Music": {
+          "weight": 0.1853435724367712,
+          "laplace_sd": 0.1372913712995498
+        }
+      },
+      "illustrative_failures": [
+        {
+          "trial_id": "trial-19cb7a353f6d8684",
+          "scene": "synthetic-07",
+          "choice_a": 1,
+          "probability_a_96": 0.24779533820243443,
+          "random_probability_a_24": 0.34308208099112053,
+          "d_optimal_probability_a_24": 0.3560001619320498
+        },
+        {
+          "trial_id": "trial-619d71aea5f15e1e",
+          "scene": "synthetic-04",
+          "choice_a": 0,
+          "probability_a_96": 0.738148460157928,
+          "random_probability_a_24": 0.6413770716681555,
+          "d_optimal_probability_a_24": 0.6851389404369634
+        },
+        {
+          "trial_id": "trial-530abdcacf160727",
+          "scene": "synthetic-07",
+          "choice_a": 1,
+          "probability_a_96": 0.3230657813286943,
+          "random_probability_a_24": 0.38518844559041454,
+          "d_optimal_probability_a_24": 0.4052824524017859
+        }
+      ]
+    }
+  ]
+}

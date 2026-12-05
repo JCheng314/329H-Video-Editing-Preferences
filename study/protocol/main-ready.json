@@ -1,0 +1,8 @@
+{
+  "design_id": "43378aba289f48a15947f9867b48885020031d1772d220e4bcf3474009654c80",
+  "opened_at_elapsed_seconds": -24092,
+  "repeat_delay_changed_at_elapsed_seconds": 67145,
+  "repeat_delay_reason": "At the participant's request after the first pass, the repeat window opened early to accommodate their schedule.",
+  "repeat_delay_seconds": 0,
+  "time_basis": "seconds_from_first_response"
+}

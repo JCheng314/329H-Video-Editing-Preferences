@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+/tmp/
+/output/
+/personal/
+/Claude outputs/
+/data/*date-shifted*
+/study/judgments/
+/study/rendered*/
+/study/assets/
+/study/montage/
+/study/tools/
+/study/tmp/
+/study/results/synthetic/
+/study/*.html

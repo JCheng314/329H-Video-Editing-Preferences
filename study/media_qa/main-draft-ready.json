@@ -1,0 +1,7 @@
+{
+  "manifest_sha256": "1d52d3000ae867681e43b8f85b3620c9c1626a97e14ac2538c9a9182fa660381",
+  "scenes": 12,
+  "clips": 96,
+  "audio_treatment": "shared-ambience-vs-music",
+  "recipe_revision": "montage-v3"
+}

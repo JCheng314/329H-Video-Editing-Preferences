@@ -1,0 +1,183 @@
+{
+  "study_design": "43378aba289f48a15947f9867b48885020031d1772d220e4bcf3474009654c80",
+  "synthetic": false,
+  "audio_treatment": "shared-ambience-vs-music",
+  "pool_n": 96,
+  "test_n": 48,
+  "test_scene_n": 4,
+  "seeds": 50,
+  "budgets": [
+    6,
+    12,
+    24,
+    48,
+    72,
+    96
+  ],
+  "baseline_log_loss": 0.6931471805599453,
+  "baseline_accuracy": 0.5,
+  "full_budget_equal": true,
+  "runtime_s": 11.991953299999295,
+  "sensitivity": [
+    {
+      "precision": 1.0,
+      "random_minus_d_optimal": -0.016832040581711373,
+      "seed_contrast_10th_90th": [
+        -0.21018104446679717,
+        0.21470361335493196
+      ],
+      "full_log_loss": 0.8393275442089898,
+      "full_accuracy": 0.4791666666666667,
+      "weights": {
+        "Editing recipe": {
+          "weight": -0.17652271018478882,
+          "laplace_sd": 0.14995885036829967
+        },
+        "Saturation": {
+          "weight": 0.04422966898256037,
+          "laplace_sd": 0.14879913332877268
+        },
+        "Soundtrack": {
+          "weight": -0.4873336695565298,
+          "laplace_sd": 0.16027003884428037
+        }
+      },
+      "illustrative_failures": [
+        {
+          "trial_id": "trial-650c0a842117d308",
+          "scene": "redwood-revelation-trail-canopy",
+          "choice_a": 0,
+          "probability_a_96": 0.7904620467068558,
+          "random_probability_a_24": 0.7801014139042199,
+          "d_optimal_probability_a_24": 0.8040102084708294
+        },
+        {
+          "trial_id": "trial-1f1bd97ef51da730",
+          "scene": "redwood-prairie-creek-to-canopy",
+          "choice_a": 0,
+          "probability_a_96": 0.7904620467068558,
+          "random_probability_a_24": 0.7801014139042199,
+          "d_optimal_probability_a_24": 0.8040102084708294
+        },
+        {
+          "trial_id": "trial-ca60225e4bb5565e",
+          "scene": "redwood-revelation-trail-canopy",
+          "choice_a": 1,
+          "probability_a_96": 0.2567123961887708,
+          "random_probability_a_24": 0.304734413279841,
+          "d_optimal_probability_a_24": 0.23558019241865413
+        }
+      ]
+    },
+    {
+      "precision": 0.1,
+      "random_minus_d_optimal": -0.13358987480330808,
+      "seed_contrast_10th_90th": [
+        -0.5425013160486966,
+        0.2339852499107284
+      ],
+      "full_log_loss": 0.844350128486295,
+      "full_accuracy": 0.4791666666666667,
+      "weights": {
+        "Editing recipe": {
+          "weight": -0.1807175127727772,
+          "laplace_sd": 0.151830853073086
+        },
+        "Saturation": {
+          "weight": 0.04529167437027851,
+          "laplace_sd": 0.15058136972797076
+        },
+        "Soundtrack": {
+          "weight": -0.499135894323631,
+          "laplace_sd": 0.16304429892041777
+        }
+      },
+      "illustrative_failures": [
+        {
+          "trial_id": "trial-650c0a842117d308",
+          "scene": "redwood-revelation-trail-canopy",
+          "choice_a": 0,
+          "probability_a_96": 0.7957120432085166,
+          "random_probability_a_24": 0.8038025746575943,
+          "d_optimal_probability_a_24": 0.832526035245778
+        },
+        {
+          "trial_id": "trial-1f1bd97ef51da730",
+          "scene": "redwood-prairie-creek-to-canopy",
+          "choice_a": 0,
+          "probability_a_96": 0.7957120432085166,
+          "random_probability_a_24": 0.8038025746575943,
+          "d_optimal_probability_a_24": 0.832526035245778
+        },
+        {
+          "trial_id": "trial-ca60225e4bb5565e",
+          "scene": "redwood-revelation-trail-canopy",
+          "choice_a": 1,
+          "probability_a_96": 0.2518339247860286,
+          "random_probability_a_24": 0.28533562081077357,
+          "d_optimal_probability_a_24": 0.19434083969126814
+        }
+      ]
+    },
+    {
+      "precision": 10.0,
+      "random_minus_d_optimal": 0.01420703196685461,
+      "seed_contrast_10th_90th": [
+        -0.05182869855266429,
+        0.0822791330572926
+      ],
+      "full_log_loss": 0.8032185385472707,
+      "full_accuracy": 0.4791666666666667,
+      "weights": {
+        "Editing recipe": {
+          "weight": -0.1443514281389006,
+          "laplace_sd": 0.1350451711334963
+        },
+        "Saturation": {
+          "weight": 0.03612075209826085,
+          "laplace_sd": 0.13443356337455797
+        },
+        "Soundtrack": {
+          "weight": -0.39757438561305497,
+          "laplace_sd": 0.1401223768282315
+        }
+      },
+      "illustrative_failures": [
+        {
+          "trial_id": "trial-650c0a842117d308",
+          "scene": "redwood-revelation-trail-canopy",
+          "choice_a": 0,
+          "probability_a_96": 0.7472221758365774,
+          "random_probability_a_24": 0.6632479623199867,
+          "d_optimal_probability_a_24": 0.6541675860392143
+        },
+        {
+          "trial_id": "trial-1f1bd97ef51da730",
+          "scene": "redwood-prairie-creek-to-canopy",
+          "choice_a": 0,
+          "probability_a_96": 0.7472221758365774,
+          "random_probability_a_24": 0.6632479623199867,
+          "d_optimal_probability_a_24": 0.6541675860392143
+        },
+        {
+          "trial_id": "trial-ca60225e4bb5565e",
+          "scene": "redwood-revelation-trail-canopy",
+          "choice_a": 1,
+          "probability_a_96": 0.29579762140540117,
+          "random_probability_a_24": 0.3885838662239543,
+          "d_optimal_probability_a_24": 0.34669618887746234
+        }
+      ]
+    }
+  ],
+  "repeats": {
+    "planned": 12,
+    "observed": 12,
+    "agreements": 9,
+    "fraction": 0.75
+  },
+  "low_confidence": {
+    "pool": 1,
+    "test": 0
+  }
+}

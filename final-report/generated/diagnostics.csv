@@ -1,0 +1,243 @@
+section,policy,budget,subset,metric,value,denominator
+early_query,Random,6,all_seeds,distinct_signed_contrasts,4.5,50
+early_query,Random,6,all_seeds,distinct_scenes,4.4,50
+early_query,Random,6,all_seeds,pairs_changing_1_factors,4.42,50
+early_query,Random,6,all_seeds,pairs_changing_2_factors,1.58,50
+early_query,Random,6,all_seeds,pairs_changing_Editing recipe,2.5,50
+early_query,Random,6,all_seeds,pairs_changing_Saturation,2.52,50
+early_query,Random,6,all_seeds,pairs_changing_Soundtrack,2.56,50
+early_query,Random,12,all_seeds,distinct_signed_contrasts,6.66,50
+early_query,Random,12,all_seeds,distinct_scenes,6.5,50
+early_query,Random,12,all_seeds,pairs_changing_1_factors,7.22,50
+early_query,Random,12,all_seeds,pairs_changing_2_factors,4.78,50
+early_query,Random,12,all_seeds,pairs_changing_Editing recipe,5.88,50
+early_query,Random,12,all_seeds,pairs_changing_Saturation,5.38,50
+early_query,Random,12,all_seeds,pairs_changing_Soundtrack,5.52,50
+early_query,Random,24,all_seeds,distinct_signed_contrasts,8.32,50
+early_query,Random,24,all_seeds,distinct_scenes,7.84,50
+early_query,Random,24,all_seeds,pairs_changing_1_factors,13.36,50
+early_query,Random,24,all_seeds,pairs_changing_2_factors,10.64,50
+early_query,Random,24,all_seeds,pairs_changing_Editing recipe,12.1,50
+early_query,Random,24,all_seeds,pairs_changing_Saturation,11.02,50
+early_query,Random,24,all_seeds,pairs_changing_Soundtrack,11.52,50
+early_query,D-optimal,6,all_seeds,distinct_signed_contrasts,6,50
+early_query,D-optimal,6,all_seeds,distinct_scenes,4.3,50
+early_query,D-optimal,6,all_seeds,pairs_changing_1_factors,3,50
+early_query,D-optimal,6,all_seeds,pairs_changing_2_factors,3,50
+early_query,D-optimal,6,all_seeds,pairs_changing_Editing recipe,3.28,50
+early_query,D-optimal,6,all_seeds,pairs_changing_Saturation,3.28,50
+early_query,D-optimal,6,all_seeds,pairs_changing_Soundtrack,2.44,50
+early_query,D-optimal,12,all_seeds,distinct_signed_contrasts,8,50
+early_query,D-optimal,12,all_seeds,distinct_scenes,6.68,50
+early_query,D-optimal,12,all_seeds,pairs_changing_1_factors,3,50
+early_query,D-optimal,12,all_seeds,pairs_changing_2_factors,9,50
+early_query,D-optimal,12,all_seeds,pairs_changing_Editing recipe,7.18,50
+early_query,D-optimal,12,all_seeds,pairs_changing_Saturation,7.16,50
+early_query,D-optimal,12,all_seeds,pairs_changing_Soundtrack,6.66,50
+early_query,D-optimal,24,all_seeds,distinct_signed_contrasts,8.7,50
+early_query,D-optimal,24,all_seeds,distinct_scenes,7.94,50
+early_query,D-optimal,24,all_seeds,pairs_changing_1_factors,3.1,50
+early_query,D-optimal,24,all_seeds,pairs_changing_2_factors,20.9,50
+early_query,D-optimal,24,all_seeds,pairs_changing_Editing recipe,16.4,50
+early_query,D-optimal,24,all_seeds,pairs_changing_Saturation,16.02,50
+early_query,D-optimal,24,all_seeds,pairs_changing_Soundtrack,12.48,50
+held_out_scene,D-optimal,6,redwood-prairie-creek-flow,log_loss,0.9886496722617502,50
+held_out_scene,D-optimal,6,redwood-prairie-creek-flow,accuracy,0.47,50
+held_out_scene,D-optimal,6,redwood-prairie-creek-to-canopy,log_loss,0.9972704229644518,50
+held_out_scene,D-optimal,6,redwood-prairie-creek-to-canopy,accuracy,0.48,50
+held_out_scene,D-optimal,6,redwood-prairie-logjams,log_loss,0.9756944994644978,50
+held_out_scene,D-optimal,6,redwood-prairie-logjams,accuracy,0.49,50
+held_out_scene,D-optimal,6,redwood-revelation-trail-canopy,log_loss,1.126978329641778,50
+held_out_scene,D-optimal,6,redwood-revelation-trail-canopy,accuracy,0.42,50
+held_out_scene,D-optimal,12,redwood-prairie-creek-flow,log_loss,0.9942128221409554,50
+held_out_scene,D-optimal,12,redwood-prairie-creek-flow,accuracy,0.4816666666666667,50
+held_out_scene,D-optimal,12,redwood-prairie-creek-to-canopy,log_loss,1.001933504492043,50
+held_out_scene,D-optimal,12,redwood-prairie-creek-to-canopy,accuracy,0.46499999999999997,50
+held_out_scene,D-optimal,12,redwood-prairie-logjams,log_loss,0.9833373959312377,50
+held_out_scene,D-optimal,12,redwood-prairie-logjams,accuracy,0.4716666666666667,50
+held_out_scene,D-optimal,12,redwood-revelation-trail-canopy,log_loss,1.1960339901858528,50
+held_out_scene,D-optimal,12,redwood-revelation-trail-canopy,accuracy,0.3616666666666667,50
+held_out_scene,D-optimal,24,redwood-prairie-creek-flow,log_loss,0.8867336233947801,50
+held_out_scene,D-optimal,24,redwood-prairie-creek-flow,accuracy,0.465,50
+held_out_scene,D-optimal,24,redwood-prairie-creek-to-canopy,log_loss,0.9146630159684773,50
+held_out_scene,D-optimal,24,redwood-prairie-creek-to-canopy,accuracy,0.4683333333333333,50
+held_out_scene,D-optimal,24,redwood-prairie-logjams,log_loss,0.8805988426213753,50
+held_out_scene,D-optimal,24,redwood-prairie-logjams,accuracy,0.46166666666666667,50
+held_out_scene,D-optimal,24,redwood-revelation-trail-canopy,log_loss,1.0901496429147939,50
+held_out_scene,D-optimal,24,redwood-revelation-trail-canopy,accuracy,0.34500000000000003,50
+held_out_scene,D-optimal,48,redwood-prairie-creek-flow,log_loss,0.7878306564910957,50
+held_out_scene,D-optimal,48,redwood-prairie-creek-flow,accuracy,0.505,50
+held_out_scene,D-optimal,48,redwood-prairie-creek-to-canopy,log_loss,0.8019666928369273,50
+held_out_scene,D-optimal,48,redwood-prairie-creek-to-canopy,accuracy,0.505,50
+held_out_scene,D-optimal,48,redwood-prairie-logjams,log_loss,0.7758365941949816,50
+held_out_scene,D-optimal,48,redwood-prairie-logjams,accuracy,0.505,50
+held_out_scene,D-optimal,48,redwood-revelation-trail-canopy,log_loss,0.94801446307501,50
+held_out_scene,D-optimal,48,redwood-revelation-trail-canopy,accuracy,0.4216666666666667,50
+held_out_scene,D-optimal,72,redwood-prairie-creek-flow,log_loss,0.7910503934385772,50
+held_out_scene,D-optimal,72,redwood-prairie-creek-flow,accuracy,0.4766666666666667,50
+held_out_scene,D-optimal,72,redwood-prairie-creek-to-canopy,log_loss,0.8096326377294929,50
+held_out_scene,D-optimal,72,redwood-prairie-creek-to-canopy,accuracy,0.4766666666666667,50
+held_out_scene,D-optimal,72,redwood-prairie-logjams,log_loss,0.7824434822161953,50
+held_out_scene,D-optimal,72,redwood-prairie-logjams,accuracy,0.4766666666666667,50
+held_out_scene,D-optimal,72,redwood-revelation-trail-canopy,log_loss,0.9495112362195746,50
+held_out_scene,D-optimal,72,redwood-revelation-trail-canopy,accuracy,0.39333333333333337,50
+held_out_scene,D-optimal,96,redwood-prairie-creek-flow,log_loss,0.7950470979034594,50
+held_out_scene,D-optimal,96,redwood-prairie-creek-flow,accuracy,0.5,50
+held_out_scene,D-optimal,96,redwood-prairie-creek-to-canopy,log_loss,0.8170959381038309,50
+held_out_scene,D-optimal,96,redwood-prairie-creek-to-canopy,accuracy,0.5,50
+held_out_scene,D-optimal,96,redwood-prairie-logjams,log_loss,0.7876754864063661,50
+held_out_scene,D-optimal,96,redwood-prairie-logjams,accuracy,0.5,50
+held_out_scene,D-optimal,96,redwood-revelation-trail-canopy,log_loss,0.9574916544223028,50
+held_out_scene,D-optimal,96,redwood-revelation-trail-canopy,accuracy,0.4166666666666667,50
+held_out_scene,Random,6,redwood-prairie-creek-flow,log_loss,0.9422251348222692,50
+held_out_scene,Random,6,redwood-prairie-creek-flow,accuracy,0.4925,50
+held_out_scene,Random,6,redwood-prairie-creek-to-canopy,log_loss,0.9693675047802972,50
+held_out_scene,Random,6,redwood-prairie-creek-to-canopy,accuracy,0.4708333333333333,50
+held_out_scene,Random,6,redwood-prairie-logjams,log_loss,0.9445136712929125,50
+held_out_scene,Random,6,redwood-prairie-logjams,accuracy,0.48583333333333334,50
+held_out_scene,Random,6,redwood-revelation-trail-canopy,log_loss,1.0423031174008939,50
+held_out_scene,Random,6,redwood-revelation-trail-canopy,accuracy,0.4291666666666667,50
+held_out_scene,Random,12,redwood-prairie-creek-flow,log_loss,0.923099116345594,50
+held_out_scene,Random,12,redwood-prairie-creek-flow,accuracy,0.4533333333333333,50
+held_out_scene,Random,12,redwood-prairie-creek-to-canopy,log_loss,0.9642534002169899,50
+held_out_scene,Random,12,redwood-prairie-creek-to-canopy,accuracy,0.44,50
+held_out_scene,Random,12,redwood-prairie-logjams,log_loss,0.9333397196707991,50
+held_out_scene,Random,12,redwood-prairie-logjams,accuracy,0.43833333333333335,50
+held_out_scene,Random,12,redwood-revelation-trail-canopy,log_loss,1.0664367867768418,50
+held_out_scene,Random,12,redwood-revelation-trail-canopy,accuracy,0.38166666666666665,50
+held_out_scene,Random,24,redwood-prairie-creek-flow,log_loss,0.8717137704592371,50
+held_out_scene,Random,24,redwood-prairie-creek-flow,accuracy,0.4533333333333333,50
+held_out_scene,Random,24,redwood-prairie-creek-to-canopy,log_loss,0.9105741062062304,50
+held_out_scene,Random,24,redwood-prairie-creek-to-canopy,accuracy,0.43333333333333335,50
+held_out_scene,Random,24,redwood-prairie-logjams,log_loss,0.8746318407980456,50
+held_out_scene,Random,24,redwood-prairie-logjams,accuracy,0.43666666666666665,50
+held_out_scene,Random,24,redwood-revelation-trail-canopy,log_loss,1.039076137558398,50
+held_out_scene,Random,24,redwood-revelation-trail-canopy,accuracy,0.34,50
+held_out_scene,Random,48,redwood-prairie-creek-flow,log_loss,0.8210157296308662,50
+held_out_scene,Random,48,redwood-prairie-creek-flow,accuracy,0.44333333333333336,50
+held_out_scene,Random,48,redwood-prairie-creek-to-canopy,log_loss,0.8434410412427062,50
+held_out_scene,Random,48,redwood-prairie-creek-to-canopy,accuracy,0.44,50
+held_out_scene,Random,48,redwood-prairie-logjams,log_loss,0.8168623764006508,50
+held_out_scene,Random,48,redwood-prairie-logjams,accuracy,0.44,50
+held_out_scene,Random,48,redwood-revelation-trail-canopy,log_loss,0.9825125839962211,50
+held_out_scene,Random,48,redwood-revelation-trail-canopy,accuracy,0.3333333333333333,50
+held_out_scene,Random,72,redwood-prairie-creek-flow,log_loss,0.8056254152424632,50
+held_out_scene,Random,72,redwood-prairie-creek-flow,accuracy,0.4583333333333333,50
+held_out_scene,Random,72,redwood-prairie-creek-to-canopy,log_loss,0.8263193807872428,50
+held_out_scene,Random,72,redwood-prairie-creek-to-canopy,accuracy,0.4583333333333333,50
+held_out_scene,Random,72,redwood-prairie-logjams,log_loss,0.79855378032208,50
+held_out_scene,Random,72,redwood-prairie-logjams,accuracy,0.4583333333333333,50
+held_out_scene,Random,72,redwood-revelation-trail-canopy,log_loss,0.9700364926259228,50
+held_out_scene,Random,72,redwood-revelation-trail-canopy,accuracy,0.3616666666666667,50
+held_out_scene,Random,96,redwood-prairie-creek-flow,log_loss,0.7950470979034594,50
+held_out_scene,Random,96,redwood-prairie-creek-flow,accuracy,0.5,50
+held_out_scene,Random,96,redwood-prairie-creek-to-canopy,log_loss,0.8170959381038309,50
+held_out_scene,Random,96,redwood-prairie-creek-to-canopy,accuracy,0.5,50
+held_out_scene,Random,96,redwood-prairie-logjams,log_loss,0.7876754864063661,50
+held_out_scene,Random,96,redwood-prairie-logjams,accuracy,0.5,50
+held_out_scene,Random,96,redwood-revelation-trail-canopy,log_loss,0.9574916544223028,50
+held_out_scene,Random,96,redwood-revelation-trail-canopy,accuracy,0.4166666666666667,50
+worst_full_fit_trials,Full fit,96,redwood-revelation-trail-canopy / trial-650c0a842117d308 / variants 2 and 7,probability_of_observed_choice,0.20953795329314395,
+worst_full_fit_trials,Random,24,redwood-revelation-trail-canopy / trial-650c0a842117d308 / variants 2 and 7,probability_of_observed_choice,0.21989858609578006,
+worst_full_fit_trials,D-optimal,24,redwood-revelation-trail-canopy / trial-650c0a842117d308 / variants 2 and 7,probability_of_observed_choice,0.19598979152917062,
+worst_full_fit_trials,,,redwood-revelation-trail-canopy / trial-650c0a842117d308 / variants 2 and 7,observed_choice_a,0,
+worst_full_fit_trials,Full fit,96,redwood-prairie-creek-to-canopy / trial-1f1bd97ef51da730 / variants 2 and 7,probability_of_observed_choice,0.20953795329314395,
+worst_full_fit_trials,Random,24,redwood-prairie-creek-to-canopy / trial-1f1bd97ef51da730 / variants 2 and 7,probability_of_observed_choice,0.21989858609578006,
+worst_full_fit_trials,D-optimal,24,redwood-prairie-creek-to-canopy / trial-1f1bd97ef51da730 / variants 2 and 7,probability_of_observed_choice,0.19598979152917062,
+worst_full_fit_trials,,,redwood-prairie-creek-to-canopy / trial-1f1bd97ef51da730 / variants 2 and 7,observed_choice_a,0,
+worst_full_fit_trials,Full fit,96,redwood-revelation-trail-canopy / trial-ca60225e4bb5565e / variants 5 and 6,probability_of_observed_choice,0.25671239618877073,
+worst_full_fit_trials,Random,24,redwood-revelation-trail-canopy / trial-ca60225e4bb5565e / variants 5 and 6,probability_of_observed_choice,0.304734413279841,
+worst_full_fit_trials,D-optimal,24,redwood-revelation-trail-canopy / trial-ca60225e4bb5565e / variants 5 and 6,probability_of_observed_choice,0.23558019241865413,
+worst_full_fit_trials,,,redwood-revelation-trail-canopy / trial-ca60225e4bb5565e / variants 5 and 6,observed_choice_a,1,
+confident_errors,Random,6,held_out,observed_choice_probability_at_most_0.20,0.22375,2400
+weight_uncertainty,Random,6,Editing recipe,mean_laplace_sd,0.6232736547175418,50
+weight_uncertainty,Random,6,Saturation,mean_laplace_sd,0.6212664022965483,50
+weight_uncertainty,Random,6,Soundtrack,mean_laplace_sd,0.6314698944397059,50
+confident_errors,Random,12,held_out,observed_choice_probability_at_most_0.20,0.15791666666666668,2400
+weight_uncertainty,Random,12,Editing recipe,mean_laplace_sd,0.44232458418754206,50
+weight_uncertainty,Random,12,Saturation,mean_laplace_sd,0.4623213129352801,50
+weight_uncertainty,Random,12,Soundtrack,mean_laplace_sd,0.4777619959166159,50
+confident_errors,Random,24,held_out,observed_choice_probability_at_most_0.20,0.12125,2400
+weight_uncertainty,Random,24,Editing recipe,mean_laplace_sd,0.30982910262034746,50
+weight_uncertainty,Random,24,Saturation,mean_laplace_sd,0.3199273252899955,50
+weight_uncertainty,Random,24,Soundtrack,mean_laplace_sd,0.3416189992990903,50
+confident_errors,Random,48,held_out,observed_choice_probability_at_most_0.20,0.06625,2400
+weight_uncertainty,Random,48,Editing recipe,mean_laplace_sd,0.21527842366590125,50
+weight_uncertainty,Random,48,Saturation,mean_laplace_sd,0.21695971654369386,50
+weight_uncertainty,Random,48,Soundtrack,mean_laplace_sd,0.23083949705703205,50
+confident_errors,Random,72,held_out,observed_choice_probability_at_most_0.20,0.024166666666666666,2400
+weight_uncertainty,Random,72,Editing recipe,mean_laplace_sd,0.1745638254252281,50
+weight_uncertainty,Random,72,Saturation,mean_laplace_sd,0.17444474655456585,50
+weight_uncertainty,Random,72,Soundtrack,mean_laplace_sd,0.1856572966104903,50
+confident_errors,Random,96,held_out,observed_choice_probability_at_most_0.20,0.0,2400
+weight_uncertainty,Random,96,Editing recipe,mean_laplace_sd,0.1499588503682998,50
+weight_uncertainty,Random,96,Saturation,mean_laplace_sd,0.14879913332877256,50
+weight_uncertainty,Random,96,Soundtrack,mean_laplace_sd,0.1602700388442804,50
+confident_errors,D-optimal,6,held_out,observed_choice_probability_at_most_0.20,0.22,2400
+weight_uncertainty,D-optimal,6,Editing recipe,mean_laplace_sd,0.5751317500931851,50
+weight_uncertainty,D-optimal,6,Saturation,mean_laplace_sd,0.5718951145522296,50
+weight_uncertainty,D-optimal,6,Soundtrack,mean_laplace_sd,0.6417816612164772,50
+confident_errors,D-optimal,12,held_out,observed_choice_probability_at_most_0.20,0.24083333333333334,2400
+weight_uncertainty,D-optimal,12,Editing recipe,mean_laplace_sd,0.4248951677718951,50
+weight_uncertainty,D-optimal,12,Saturation,mean_laplace_sd,0.43173847547097205,50
+weight_uncertainty,D-optimal,12,Soundtrack,mean_laplace_sd,0.4645337539360944,50
+confident_errors,D-optimal,24,held_out,observed_choice_probability_at_most_0.20,0.13916666666666666,2400
+weight_uncertainty,D-optimal,24,Editing recipe,mean_laplace_sd,0.2711932280915416,50
+weight_uncertainty,D-optimal,24,Saturation,mean_laplace_sd,0.2709019717311993,50
+weight_uncertainty,D-optimal,24,Soundtrack,mean_laplace_sd,0.3369439520906965,50
+confident_errors,D-optimal,48,held_out,observed_choice_probability_at_most_0.20,0.020833333333333332,2400
+weight_uncertainty,D-optimal,48,Editing recipe,mean_laplace_sd,0.18888239300076337,50
+weight_uncertainty,D-optimal,48,Saturation,mean_laplace_sd,0.18388098006450232,50
+weight_uncertainty,D-optimal,48,Soundtrack,mean_laplace_sd,0.20206969571495514,50
+confident_errors,D-optimal,72,held_out,observed_choice_probability_at_most_0.20,0.006666666666666667,2400
+weight_uncertainty,D-optimal,72,Editing recipe,mean_laplace_sd,0.16296109349356563,50
+weight_uncertainty,D-optimal,72,Saturation,mean_laplace_sd,0.16139504984368358,50
+weight_uncertainty,D-optimal,72,Soundtrack,mean_laplace_sd,0.17924238728980557,50
+confident_errors,D-optimal,96,held_out,observed_choice_probability_at_most_0.20,0.0,2400
+weight_uncertainty,D-optimal,96,Editing recipe,mean_laplace_sd,0.1499588503682998,50
+weight_uncertainty,D-optimal,96,Saturation,mean_laplace_sd,0.14879913332877256,50
+weight_uncertainty,D-optimal,96,Soundtrack,mean_laplace_sd,0.1602700388442804,50
+low_confidence,,,block 1 / 1_factor_pairs,choices_flagged,1,12
+low_confidence,,,block 1 / 2_factor_pairs,choices_flagged,0,12
+low_confidence,,,block 1 / all_pairs,choices_flagged,1,24
+low_confidence,,,block 2 / 1_factor_pairs,choices_flagged,0,14
+low_confidence,,,block 2 / 2_factor_pairs,choices_flagged,0,10
+low_confidence,,,block 2 / all_pairs,choices_flagged,0,24
+low_confidence,,,block 3 / 1_factor_pairs,choices_flagged,0,11
+low_confidence,,,block 3 / 2_factor_pairs,choices_flagged,0,13
+low_confidence,,,block 3 / all_pairs,choices_flagged,0,24
+low_confidence,,,block 4 / 1_factor_pairs,choices_flagged,0,8
+low_confidence,,,block 4 / 2_factor_pairs,choices_flagged,0,16
+low_confidence,,,block 4 / all_pairs,choices_flagged,0,24
+low_confidence,,,block 5 / 1_factor_pairs,choices_flagged,0,12
+low_confidence,,,block 5 / 2_factor_pairs,choices_flagged,0,12
+low_confidence,,,block 5 / all_pairs,choices_flagged,0,24
+low_confidence,,,block 6 / 1_factor_pairs,choices_flagged,0,15
+low_confidence,,,block 6 / 2_factor_pairs,choices_flagged,0,9
+low_confidence,,,block 6 / all_pairs,choices_flagged,0,24
+pacing_by_soundtrack,,,pool / acadia-rocky-shore / Ambience,fast_selected,0,1
+pacing_by_soundtrack,,,pool / acadia-rocky-shore / Bach,fast_selected,1,1
+pacing_by_soundtrack,,,pool / grand-canyon-bright-angel-montage / Ambience,fast_selected,0,1
+pacing_by_soundtrack,,,pool / grand-canyon-bright-angel-montage / Bach,fast_selected,0,1
+pacing_by_soundtrack,,,pool / kilauea-lower-east-rift / Ambience,fast_selected,0,1
+pacing_by_soundtrack,,,pool / kilauea-lower-east-rift / Bach,fast_selected,0,1
+pacing_by_soundtrack,,,pool / pictured-rocks-lake-superior / Ambience,fast_selected,0,1
+pacing_by_soundtrack,,,pool / pictured-rocks-lake-superior / Bach,fast_selected,0,1
+pacing_by_soundtrack,,,pool / yellowstone-floodwater / Ambience,fast_selected,1,1
+pacing_by_soundtrack,,,pool / yellowstone-floodwater / Bach,fast_selected,1,1
+pacing_by_soundtrack,,,pool / yellowstone-lower-geyser-basin / Ambience,fast_selected,1,1
+pacing_by_soundtrack,,,pool / yellowstone-lower-geyser-basin / Bach,fast_selected,1,1
+pacing_by_soundtrack,,,pool / yellowstone-morning-fog / Ambience,fast_selected,0,1
+pacing_by_soundtrack,,,pool / yellowstone-morning-fog / Bach,fast_selected,1,1
+pacing_by_soundtrack,,,pool / yosemite-waterfalls / Ambience,fast_selected,0,1
+pacing_by_soundtrack,,,pool / yosemite-waterfalls / Bach,fast_selected,0,1
+pacing_by_soundtrack,,,test / redwood-prairie-creek-flow / Ambience,fast_selected,1,1
+pacing_by_soundtrack,,,test / redwood-prairie-creek-flow / Bach,fast_selected,0,1
+pacing_by_soundtrack,,,test / redwood-prairie-creek-to-canopy / Ambience,fast_selected,1,1
+pacing_by_soundtrack,,,test / redwood-prairie-creek-to-canopy / Bach,fast_selected,0,1
+pacing_by_soundtrack,,,test / redwood-prairie-logjams / Ambience,fast_selected,1,1
+pacing_by_soundtrack,,,test / redwood-prairie-logjams / Bach,fast_selected,0,1
+pacing_by_soundtrack,,,test / redwood-revelation-trail-canopy / Ambience,fast_selected,0,1
+pacing_by_soundtrack,,,test / redwood-revelation-trail-canopy / Bach,fast_selected,0,1
+delayed_repeats,,,pool,agreement,5,8
+delayed_repeats,,,test,agreement,4,4

@@ -1,0 +1,238 @@
+\documentclass{article}
+\usepackage[preprint]{neurips_2025}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\DeclareMathSizes{9}{10}{7}{5}
+\usepackage{pdfpages}
+\usepackage{hyperref}
+\urlstyle{same}
+\hypersetup{hidelinks,pdftitle={Learning Personal Video-Editing Preferences from Pairwise Feedback}}
+
+\title{Learning Personal Video-Editing Preferences\\from Pairwise Feedback}
+\author{Juntao Cheng\\CS329H, Stanford University}
+
+\usepackage{graphicx}
+\newcommand{\PaperContrast}{}
+\newcommand{\PaperFullLoss}{}
+\newcommand{\PaperFullAccuracy}{}
+\newcommand{\PaperPoolN}{}
+\newcommand{\PaperTestN}{}
+\newcommand{\PaperRepeatAgreement}{}
+\input{generated/summary.tex}
+\input{generated/exploratory.tex}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A viewer can choose between two edits without specifying how much pacing, color, or sound should matter. We fit a three-feature Bradley--Terry model to the author's choices and compare random with local D-optimal query selection on the same recorded judgments. Across five feedback budgets, the mean difference in held-out log loss (random minus D-optimal) was $\PaperContrast$. Neither policy had a consistent advantage across query seeds. Using all \PaperPoolN{} learning comparisons, the model scored $\PaperFullLoss$ log loss on \PaperTestN{} comparisons from unseen footage, worse than a constant predictor's $0.6931$. Accuracy was near chance (\PaperFullAccuracy{}). The author chose Bach over location sound more often in the held-out scenes, and chose higher saturation more often there as well. The submission includes the code and archived choices.\footnote{Project repository: \url{https://github.com/JCheng314/329H-Video-Editing-Preferences}.}
+\end{abstract}
+
+\section{Introduction}
+
+An editing assistant can present a viewer with several versions of the same footage. The viewer may readily choose a final cut while finding it difficult to explain why a quicker montage works in one scene or how much more vivid the colors should be. Asking the viewer to compare finished alternatives makes those preferences observable. Each comparison still requires viewing two clips, so the assistant has a reason to choose its questions carefully.
+
+We ask two questions. First, does D-optimal selection reduce held-out log loss relative to random selection at the same feedback budget? We hypothesize that its benefit is largest when relatively few labels have been revealed. Second, can a model using three additive editing features predict the same participant's choices on unseen footage? To answer the first question we hold the statistical model fixed and vary which labels it receives. To answer the second we compare predictions on new scenes with a constant-probability baseline.
+
+We study one participant making pairwise choices among edits of short scenes. The study contributes a reproducible way to construct and label those edits, an equal-budget replay of two query strategies on common judgments, and an evaluation on held-out source footage. The comparison isolates a choice facing a small editing assistant with a fixed library of candidates. It must learn from a limited number of responses while working with a simple, interpretable representation of the edits.
+
+\section{Background and Related Work}
+
+\subsection{Learning preferences from comparisons}
+
+Pairwise feedback records which of two candidates a person chooses. An edit's utility in this setting is a latent score used to explain those choices. Bradley--Terry turns the utility difference into a probability, allowing a viewer to make different choices on repeated presentations of the same comparison \citep{bradley1952}. The model can assign relative scores to editing recipes without requiring the participant to define an absolute rating scale. Its predictions refer to the task named in the prompt, here the choice of a final version of the clip.
+
+Using a few known attributes for utility lets choices inform predictions for other edits that share those attributes. For example, a slow-versus-fast pair with the same color and soundtrack contributes evidence about the editing recipe. A pair that changes both recipe and soundtrack gives evidence about the trade-off between them. An additive model fits a single set of weights for both kinds of comparisons. This makes the fit interpretable and gives it a rule for unseen footage. It also makes stable weights across scenes a substantive assumption.
+
+\citet{poddar2024} infer a latent representation from each user's feedback to model preference differences across people. Our case study asks a complementary question about one viewer. Can weights learned from this person's choices predict what the same person will choose when the footage changes?
+
+\subsection{Selecting comparisons under a feedback budget}
+
+Active preference learning uses already observed responses to choose the next question. In robotics, \citet{sadigh2017} generate trajectory comparisons to elicit a person's reward. \citet{biyik2018} extend this line of work to batch selection, where several comparisons can be prepared before the user answers. The unit of cost in our study is one revealed choice from a fixed library of rendered comparisons. Replay gives the two policies access to the same potential labels and changes the order in which they can use them.
+
+\citet{guo2019} are a close methodological precedent. They compare experimental-design criteria with random selection using feature differences between items. Their batch setting combines available absolute labels with comparisons. Our sequential setting uses only the participant's pairwise labels, and measures the probability assigned to choices on new scenes. This makes it possible to compare the value of the acquisition rule under the particular candidate pool an editor has already prepared.
+
+\subsection{Human judgments of video edits}
+
+In computational video editing, what counts as a successful edit depends on the decision being delegated. \citet{pardo2021} asked professional editors to choose between alternative transitions. Their model's cuts were chosen more often than randomly placed cuts, and editors still favored professionally placed cuts in direct comparisons. Here both edits in a pair are already rendered. Randomization determines which pair the learner sees next.
+
+Personalized highlight detection offers a complementary example. \citet{chen2021} use a viewer's previously selected highlights as evidence about which moments in new footage will be interesting to that viewer. A highlight model selects material, while this study elicits an explicit choice about how a given scene should be presented. Together these settings distinguish learning which material a person values, detecting plausible edits, and learning the person's preference over finished versions.
+
+\section{Methods}
+
+Choice modeling and parameter learning (Lectures 2--5) give a likelihood for a viewer's binary judgments. Bayesian estimation (Lecture 6) supplies a prior and a Laplace approximation to uncertainty in the fitted weights. Efficient elicitation (Lecture 7) connects Fisher information from a proposed comparison to D-optimal design. Individual reward modeling (Lecture 9) motivates predicting future choices of the same viewer.
+
+\subsection{Stimuli, pair construction, and collection}
+
+The participant was the author, who designed the treatments and knew the hypotheses. Each 12-second scene has eight variants. The slow recipe holds two or three longer shots. The fast recipe cuts among five or six distinct moments or viewpoints specified in the media manifest. The author approved the two prototypes. The records identify the shots and their timings but do not attribute individual selections or give a formal highlight-ranking rule. Both recipes use saturation multipliers of 0.75 (muted) and 1.25 (vivid). A continuous location recording and a fixed excerpt of Bach's Prelude in C major, BWV~846, performed by Kimiko Ishizaka, each target $-18$ loudness units relative to full scale. FFmpeg rendered the clips at $1280\times720$ pixels and 24 frames per second.
+
+The proposal specified silence and an interleaving recipe. In piloting, silence felt unnatural and interleaving disrupted the apparent action or sound. The author approved a continuous ambience track shared across both visual recipes and a faster montage of highlights. The final two-scene pilot recorded six choices and a playback, treatment, and workload checklist. Pilot footage and answers were reserved for protocol development.
+
+Design seed 329 selected among eight-learning/four-test splits that kept each source group intact. Eight learning scenes span six groups. All four held-out scenes, including Revelation Trail Canopy, belong to the Prairie Creek Redwoods group. Every scene uses the same 12 pairs (Appendix~\ref{app:pairs}). Six isolate one factor. Recipe changes at muted saturation, saturation changes in the slow recipe, and soundtrack changes at vivid saturation. Six pairs change two factors, none changes three, and every variant appears three times.
+
+The author chose a final cut for each pair and could flag low confidence. Display sides were randomized and treatments were perceptible. The lower-numbered variant is canonical $A$, the higher is $B$. The 156 choices were recorded over approximately 19 hours. Learning and test trials were interleaved in blocks of 24. All 144 first-pass choices were retained. After the first pass the author shortened the planned one-hour wait for scheduling reasons. The 12 repeats (one per scene) were used only to assess agreement.
+
+The split, pairs, budgets, seeds, priors and primary contrast were fixed before collection opened. During collection, the evaluation code was resealed after a simulated replay exposed a convergence failure at prior precision 10. The revision added a numerical refinement to the same objective. As the participant, I did not revisit any of my earlier choices. The sequence of events and both code seals accompany the submission in \path{study/protocol/evaluation-readiness.md}.
+
+\subsection{Feature-based preference model}
+\label{sec:model}
+
+For a video variant $v$, let $z(v)$ be its fixed three-dimensional feature vector. Its entries are coded as $-1$ and $+1$, with $+1$ denoting the faster recipe, higher saturation, and the Bach recording, respectively. The participant's unknown weight vector $w$ has one real-valued entry per feature and is shared across scenes. For a fixed, canonically ordered pair $(A,B)$, define $x=z(A)-z(B)$ and the logistic function $\sigma(t)=1/(1+e^{-t})$ for real input $t$. With transpose denoted by $\top$, the Bradley--Terry choice probability is
+\begin{equation}
+  \Pr(A\text{ is chosen}\mid x,w)=\sigma(w^\top x).
+  \label{eq:choice}
+\end{equation}
+The additive utility of $v$ is $w^\top z(v)$. Maximum a posteriori estimation uses a zero-mean Gaussian prior with independent coordinates and common precision $\lambda>0$. The fit minimizes the sum of logistic losses for revealed choices plus $\lambda w^\top w/2$. The primary precision is 1, with 0.1 and 10 used for sensitivity checks. The trust-region solver (\texttt{trust-exact}) is followed by a safeguarded Newton refinement when needed. The accepted fit has maximum absolute gradient component at most $10^{-6}$. Both policies plug the fitted weights into Eq.~\eqref{eq:choice}. The $3\times3$ Laplace covariance $\Sigma$ is the inverse Hessian of the penalized loss at the fit. The Gaussian penalty supplies positive curvature in every direction, so this inverse exists.
+
+\subsection{Selection rules and evaluation}
+
+For a given seed, both policies begin with the same three pairs, one isolating each factor. Random selection then samples uniformly from unused pairs. For a candidate with difference $x$ and fitted choice probability $q$, local D-optimal selection adds Fisher information $q(1-q)xx^\top$ to the current precision matrix $\Sigma^{-1}$. The resulting gain in its log determinant is $g(x)=\log(1+q(1-q)x^\top\Sigma x)$ (derivation in the appended plan). The policy chooses a maximum-scoring pair, breaking numerical ties at random, then reveals its label and refits.
+
+Replay uses 50 matched seeds and the same held-out responses for both policies. At each budget the per-trial loss is the negative natural logarithm of the probability assigned to the observed choice, averaged across the 48 test trials. The primary contrast averages random-policy minus D-optimal loss equally over budgets 6, 12, 24, 48, and 72 within each seed, then averages over seeds. Positive values favor D-optimal. At budget 96 both policies use the entire learning pool and must make identical predictions. The fixed baseline assigns each choice probability $0.5$, giving log loss $-\log(0.5)=\log 2$ on every comparison. Accuracy gives a prediction of exactly $0.5$ half credit, giving the constant baseline $50\%$ accuracy. The repository documents how to regenerate media, verify inputs, replay both policies, and build the paper assets from the archived responses.
+
+\section{Results}
+\label{sec:results}
+
+Table~\ref{tab:outcomes} gives the prespecified contrast and full-pool results. Figure~\ref{fig:learning} shows the budget-specific held-out loss of each policy.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.94\linewidth]{generated/learning-curves.pdf}
+  \caption{Held-out prediction by number of revealed learning judgments at the primary prior precision. Curves show means across the 50 matched query seeds, bands span their 10th to 90th percentiles, and the reference line marks the 50/50 predictor. The bands describe variability across query orders on fixed data.}
+  \label{fig:learning}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Main-study outcomes. The primary contrast is random minus D-optimal held-out log loss, averaged over the five budgets below 96. Planned first-pass counts are 96 and 48. Repeat agreement uses the number of completed repeat pairs as its denominator.}
+  \label{tab:outcomes}
+  \begin{tabular}{@{}lr@{}}
+    \toprule
+    Outcome & Value\\
+    \midrule
+    Primary contrast across five feedback budgets & $\PaperContrast$\\
+    Full-pool model held-out log loss & \PaperFullLoss\\
+    Full-pool model held-out accuracy & \PaperFullAccuracy\\
+    Constant 50/50 predictor log loss and accuracy & $0.6931$, $50\%$\\
+    Actual first-pass learning and held-out judgments & \PaperPoolN{} / \PaperTestN\\
+    Delayed repeats agreeing with first pass & \PaperRepeatAgreement\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Primary and secondary results.}
+The primary random-minus-D-optimal difference was $\PaperContrast$ log-loss units. The 10th and 90th percentiles over 50 query seeds were $\PaperStat{seedLow}$ and $\PaperStat{seedHigh}$. The mean differences at budgets 6, 12, 24, 48, and 72 were $\PaperStat{budget6}$, $\PaperStat{budget12}$, $\PaperStat{budget24}$, $\PaperStat{budget48}$, and $\PaperStat{budget72}$, respectively. D-optimal had higher loss at the two smallest budgets, contrary to the directional hypothesis. The contrast was $\PaperStat{contrastWeak}$ at $\lambda=0.1$ and $\PaperStat{contrastStrong}$ at $\lambda=10$ on the archived Windows run. A Linux reproduction gave $0.0153$ at $\lambda=10$ because rounding can change D-optimal tie breaks. The primary result agreed across the two runs.
+
+At budget 96, both policies used the same labels and gave identical predictions. At $\lambda=1$, they correctly ranked 23 of the 48 test pairs (one fewer than half). Their log loss of $\PaperFullLoss$ exceeded the constant predictor's $0.6931$. The optional prespecified model added each edit's pacing code times its soundtrack code to the three main effects. Its fourth weight was $\ExploreStat{interactionWeight}$ at full budget and its held-out log loss was $\ExploreStat{interactionLoss}$. Allowing this interaction did not improve full-pool prediction. Its policy contrast across budgets at $\lambda=1$ was $\ExploreStat{interactionContrast}$.
+
+\paragraph{Where the model lost probability.}
+Full-pool loss was $\PaperStat{sceneFlow}$ for Prairie Creek Flow, $\PaperStat{sceneCanopy}$ for Prairie Creek to Canopy, $\PaperStat{sceneLogjams}$ for Prairie Logjams, and $\PaperStat{sceneTrail}$ for Revelation Trail Canopy. In Prairie Creek to Canopy and Revelation Trail Canopy, the author chose fast with Bach over slow with location sound, both vivid. The additive model assigned each observed choice probability $\PaperStat{errorProb}$. The interaction feature equals $+1$ for both alternatives (fast and Bach are both positive, slow and location sound both negative), so its paired difference is zero. The added coefficient cannot directly distinguish these two alternatives.
+
+The full-pool weights for the fast recipe, vivid color, and Bach were $(\PaperStat{weights})$, with Laplace standard deviations $(\PaperStat{sds})$ conditional on the model and prior. In exploratory checks, this fit achieved learning-set log loss $\ExploreStat{trainLoss}$ and accuracy $\ExploreStat{trainAcc}\%$. Figure~\ref{fig:choice-shift} breaks down the choices by factor. The author chose Bach in 13 of 48 eligible learning pairs and 18 of 24 held-out pairs. Vivid color rose from 25 of 48 to 22 of 24, while fast editing was less common in both sets. Some pairs change two factors and enter two bars, so these marginal shares describe choices among the actual alternatives.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.87\linewidth]{generated/choice-shift.pdf}
+  \caption{Exploratory comparison by factor. Among pairs where the factor differs, each bar gives the share for which the author chose its $+1$ level. Labels give choices of that level over eligible pairs. All four held-out scenes belong to one source group.}
+  \label{fig:choice-shift}
+\end{figure}
+
+\paragraph{Synthetic validation.}
+One draw of synthetic labels from the additive logistic model (seed 7482) used the same 12 pair templates per scene and the same split sizes. The full-pool fit at $\lambda=1$ predicted those held-out labels with log loss $\ExploreStat{simLoss}$ and accuracy $\ExploreStat{simAcc}\%$. The random-minus-D-optimal contrasts were $\ExploreStat{simWeak}$, $\ExploreStat{simPrimary}$, and $\ExploreStat{simStrong}$ at precisions $0.1$, $1$, and $10$. In this draw, a correctly specified model predicted above chance while active selection still gave little advantage at the primary precision.
+
+\section{Discussion and Limitations}
+
+\subsection{Broader query coverage and held-out prediction}
+
+The learning pool repeats 12 templates, producing nine distinct signed feature differences. At budgets 6, 12, and 24, D-optimal had covered an average of $\PaperStat{directionsD6}$, $\PaperStat{directionsD12}$, and $\PaperStat{directionsD24}$ directions. Random covered $\PaperStat{directionsR6}$, $\PaperStat{directionsR12}$, and $\PaperStat{directionsR24}$. Thus even random selection sampled most directions early. The synthetic result shows how the small contrast can arise when the additive model is correct. One simulated data set cannot establish its expected size or isolate the contribution of pool geometry in the human data.
+
+Candidates with identical feature differences have the same fitted probability and local information. D-optimal can therefore narrow uncertainty about the three coefficients while gaining little ability to predict a response on different footage. Accuracy stays near chance when the ranking often puts the wrong edit first. Log loss also penalizes the confidence of those errors.
+
+A stronger prior pulls probabilities toward one half. At precision 10, full-pool loss improved to $\PaperStat{fullLossStrong}$, still above $\log 2$. At the primary precision each of the two fast-with-Bach choices cost $-\log(\PaperStat{errorProb})\approx1.56$ units of log loss. Assigning each side probability one half costs only $0.69$.
+
+\citet{guo2019} also use Bradley--Terry feature differences and a greedy log-determinant rule, applying an unweighted feature approximation in batch selection alongside available absolute labels. The present design uses current estimated response probabilities to weight each candidate and updates after a single pairwise response. In Guo et al., D-optimal selection beat random across reported budgets on their retinal dataset, while its advantage on the CAMRa movie data appeared only at smaller batch sizes. Their area under the receiver operating characteristic curve (AUC) measures discrimination. Our held-out log loss scores the probability assigned to the actual choice. The comparison is about how performance relative to the random baseline changes with budget.
+
+\subsection{How far the additive features travel}
+
+How well did the learning scenes predict one another? In an exploratory leave-one-scene-out check, each fit used seven learning scenes and scored all 12 choices in the eighth. Across all 96 predictions, mean log loss was $\ExploreStat{losoLoss}$ (close to $\log 2$), accuracy was $\ExploreStat{losoAcc}\%$, and $\ExploreStat{losoAbove}$ of eight scenes exceeded $\log 2$ in loss. A held-out learning scene could share a source group with a training scene. Even this less demanding split showed little gain in probability assigned to observed choices.
+
+All four Prairie Creek scenes exceeded the constant predictor's loss. An exploratory fit to the 48 held-out choices alone gave weights $(\ExploreStat{holdWeights})$ for recipe, saturation, and soundtrack. The larger positive saturation weight and reversal of the soundtrack weight agree with the choice counts in Figure~\ref{fig:choice-shift}. Those coefficients use the test labels and serve only to describe this transfer failure. A single held-out group cannot distinguish a repeatable source effect from variability across scenes or judgments.
+
+Each scene also has two slow-versus-fast pairs at muted saturation, one with Bach and one with location sound. An additive model gives them identical pacing probabilities. The author's choice of pacing switched between soundtracks in two of eight learning scenes and three of four held-out scenes. These few reversals can reflect context or response variability. The prespecified interaction failed to improve held-out loss. On different tasks, \citet{bergstrom2024} also observed early gains followed by a plateau for models using only shared features.
+
+The fixed music recording improves control and limits the meaning of the soundtrack coefficient. Replacing ambience with Bach jointly changes the presence of natural sounds, the music itself, and how sound fits the images. Similarly, the two pacing levels vary both shot selection and cutting frequency. The coefficients are associations with these specific treatment recipes. In a separate factorial study, \citet{sam2023} found that editing density and music-induced arousal each altered the subjective speed of time passage. That result points to one way viewing experience can differ under the two editing dimensions. Subjective time passage and choice of a final edit are distinct outcomes. Tests of soundtrack fit across genres, tracks, and video formats would require broader stimuli.
+
+\subsection{Comparing plausible final edits}
+
+Holding footage fixed makes the edits comparable and the manipulations recognizable, especially to the person who designed them. The final-cut prompt can elicit an editing rule someone would use professionally even when a different edit would be more enjoyable in isolation. Repeated sources can also change viewers' attention or reported scoring strategies \citep{janowski2019}.
+
+The collection player marked a clip watched upon a playback-ended event and permitted seeking and speed changes. Two 12-second clips take 24 seconds to view sequentially at normal speed. Among $\ExploreStat{gapCount}$ consecutive first-pass response intervals, $\ExploreStat{gapUnder24}$ (68\%) were shorter than 24 seconds, $\ExploreStat{gapUnder15}$ were shorter than 15 seconds, and the median was $\ExploreStat{gapMedian}$ seconds (minimum $\ExploreStat{gapMin}$). Many comparisons therefore allowed only abbreviated or accelerated viewing between responses. These intervals do not identify which portions were watched. Incomplete exposure could affect judgments of pacing or soundtrack. All choices were retained.
+
+The task offered a low-confidence flag but no indifference option. The author flagged one first-pass choice. Repeats began about 30 minutes after the final first-pass response and followed their own originals by about 43 minutes to 19 hours. Five of eight learning repeats and four of four test repeats agreed. To illustrate the assumptions needed to interpret 9/12 agreement, suppose every pair has a fixed preferred answer, and each presentation independently returns it with the same probability $p\geq 1/2$. Two answers agree if both are correct or both are reversed, giving agreement $p^2+(1-p)^2$. Equating that to $9/12$ gives $(2p-1)^2=2(9/12)-1$ and $p=(1+\sqrt{0.5})/2\approx0.85$. Recognition, changing preferences and pair-specific difficulty can all violate that model. Twelve repeats cannot establish an accuracy ceiling or apportion the observed log loss between noise and transfer.
+
+Close comparisons are valuable when they expose a reproducible trade-off, such as preserving a landscape's sense of place or emphasizing motion. Allowing slight, clear, or no preference responses would help distinguish uncertainty about the task from genuine indifference. \citet{biyik2020} explicitly account for whether a user can answer a query. Here the acquisition score used only the model's uncertainty and coded feature differences.
+
+All policy seeds reuse the same person's labels, and comparisons reuse clips. Their spread measures variation in query order. It gives no sampling interval for other viewers or source groups. The live effect of adaptive ordering on response effort or fatigue also remains unknown.
+
+\subsection{From pairwise prediction to recommending an edit}
+
+Every scene contains all eight combinations of the three settings. Maximizing additive utility selects the $+1$ level for positive weights and the $-1$ level for negative weights. The full-pool fit therefore recommends \emph{slow, vivid, with location sound} for every scene. The small positive saturation coefficient suffices to choose vivid even though its magnitude is uncertain. A ranking rule cannot adapt this recipe to a particular scene without adding context to the model.
+
+The held-out task observes choices on specified pairs of edits. Performance on those pairs supports a claim about their predicted probabilities. To check whether a recommendation works in practice, an evaluation could ask the participant to select a final version from the entire set of variants for new footage, then check whether the model's top version agrees. A second test could compare how often the user accepts the first suggestion, needs another option, or requests a change. These outcomes would measure what happens when a predicted preference is used to make an editing decision.
+
+If the leading candidates differ only in pacing, comparing those two clips could settle what the assistant presents. A saturation comparison might reduce overall parameter uncertainty while leaving that decision unchanged. Decision-focused elicitation values a query by how much its answer is expected to improve the recommendation \citep{viappiani2010}. A follow-up could test whether answerable comparisons between leading edits improve final-cut recommendations on independent source groups. Distinguishing truly interchangeable edits would carry less value if neither choice materially affects the editing goal.
+
+\section{Conclusion and Future Work}
+
+The study contributes a reusable stimulus and collection protocol, pairwise judgments and code in the submission archive, an equal-budget comparison on common labels, and an evaluation on a held-out source group. D-optimal selection broadened early coverage. Random selection soon covered most available directions, and the hypothesized small-budget predictive gain did not materialize. The fit captured choices on seen footage but assigned too little probability to choices on the new source. Soundtrack and saturation choices shifted most. For an editing assistant with a limited comparison library, these results motivate testing context-dependent preferences before investing in a more elaborate query rule.
+
+\paragraph{Recruit more participants and diversify the material.}
+Increase the number of independent source groups and tracks, with common anchor comparisons across participants and a balanced subset per participant. This would help distinguish individual taste from reproducible responses to a treatment and reduce repeated viewing for each person. Richer models could capture underlying preferences that vary with scene or editing context, but a reliable comparison requires more judgments and more diverse source groups than this single-participant study provides.
+
+\paragraph{Expand and isolate editing choices.}
+Compare matched visual content at multiple cut rates. Separately manipulate ambience-only, the same ambience with music added, and music-only soundtracks across more excerpts. These controls would clarify which decision a fitted weight summarizes before extending the library to treatments such as transitions.
+
+\paragraph{Define suitable pairs for complex scenes.}
+State the editorial goal before constructing a pair, such as preserving a sense of place or emphasizing action. Compare two plausible versions of the same scene that reveal a specific trade-off. Pilot discriminability, the frequency of indifference, agreement on repeat judgments, and the effort required to answer. Use focused single-factor comparisons for interpretation and multi-factor comparisons where a meaningful editorial trade-off requires them. A live test can then compare policies on both prediction and participant effort.
+
+\paragraph{Acknowledgment.}
+Claude reviewed the manuscript and study materials. Codex assisted with the revisions and reproducibility checks.
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section{Comparison templates}\label{app:pairs}
+
+Each scene uses the same 12 comparisons. The variant number is the sum of 4 for the fast recipe, 2 for vivid saturation, and 1 for Bach. A level contributes zero for slow, muted, or location sound, respectively. For example, variant 6 is fast and vivid with location sound. For every pair, $A$ has the smaller number. In the last column $x=z(A)-z(B)$ lists the signed recipe, saturation, and soundtrack differences. Every factor code is $-1$ or $+1$, so a change between levels contributes $-2$ or $+2$. The repeated directions in the first six rows yield nine distinct signed differences overall.
+
+\begin{center}
+\small
+\begin{tabular}{@{}clll@{}}
+\toprule
+Pair $(A,B)$ & Variant $A$ & Variant $B$ & $x$\\
+\midrule
+$(0,4)$ & slow, muted, location & fast, muted, location & $(-2,0,0)$\\
+$(1,5)$ & slow, muted, Bach     & fast, muted, Bach     & $(-2,0,0)$\\
+$(0,2)$ & slow, muted, location & slow, vivid, location & $(0,-2,0)$\\
+$(1,3)$ & slow, muted, Bach     & slow, vivid, Bach     & $(0,-2,0)$\\
+$(2,3)$ & slow, vivid, location & slow, vivid, Bach     & $(0,0,-2)$\\
+$(6,7)$ & fast, vivid, location & fast, vivid, Bach     & $(0,0,-2)$\\
+\midrule
+$(0,6)$ & slow, muted, location & fast, vivid, location & $(-2,-2,0)$\\
+$(3,5)$ & slow, vivid, Bach     & fast, muted, Bach     & $(-2,2,0)$\\
+$(1,4)$ & slow, muted, Bach     & fast, muted, location & $(-2,0,2)$\\
+$(2,7)$ & slow, vivid, location & fast, vivid, Bach     & $(-2,0,-2)$\\
+$(4,7)$ & fast, muted, location & fast, vivid, Bach     & $(0,-2,-2)$\\
+$(5,6)$ & fast, muted, Bach     & fast, vivid, location & $(0,-2,2)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Pre-analysis plan (dated November 6, 2026)}\label{app:preanalysis}
+The following pages reproduce the original pre-analysis plan. The changes to the stimuli, optimizer, and repeat schedule during the study are documented in Section~3.
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}}]{pre-analysis-plan.pdf}
+\end{document}

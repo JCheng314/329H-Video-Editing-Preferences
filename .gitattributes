@@ -1,0 +1,7 @@
+# Freeze validation hashes the exact bytes of these three source files.
+/study/analysis.py -text
+/study/judgments.py -text
+/study/protocol.py -text
+/study/protocol/archive/analysis-pre-optimizer-fix.py -text
+/study/results/reference/*.csv -text
+/study/results/reference/*.json -text

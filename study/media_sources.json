@@ -1,0 +1,880 @@
+{
+  "recipe_revision": "montage-v3",
+  "audio_treatment": "shared-ambience-vs-music",
+  "music": {
+    "file": "assets/bach.ogg",
+    "start": 2,
+    "source": "https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_01_Prelude_No._1_in_C_major,_BWV_846.ogg",
+    "license": "CC0 1.0",
+    "credit": "Johann Sebastian Bach, Prelude in C major, BWV 846, performed by Kimiko Ishizaka"
+  },
+  "scenes": [
+    {
+      "id": "creek",
+      "title": "Lost Man Creek",
+      "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+      "credit": "U.S. National Park Service, Redwood National and State Parks",
+      "license": "NPS archive permits free use of this HD footage for any media project.",
+      "audio": {
+        "file": "assets/lost.mp4",
+        "start": 174
+      },
+      "slow": [
+        {
+          "file": "assets/lost.mp4",
+          "start": 44,
+          "duration": 6,
+          "note": "Ferns and a mossy trunk frame the first glimpse of water."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 208,
+          "duration": 6,
+          "note": "The dark bend is framed by leaning trunks and a densely fern-covered bank."
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/lost.mp4",
+          "start": 44,
+          "duration": 2,
+          "note": "Ferns and a mossy trunk frame the first glimpse of water."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 66,
+          "duration": 2,
+          "note": "The winding channel opens between sunlit leaning trunks."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 118,
+          "duration": 2,
+          "note": "A wider view through straight redwoods places the creek in the forest."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 149,
+          "duration": 2,
+          "note": "A low view isolates the golden reflections and small surface ripples."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 179,
+          "duration": 2,
+          "note": "The view opens upstream past the gravel edge toward a sunlit bank."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 208,
+          "duration": 2,
+          "note": "The dark bend is framed by leaning trunks and a densely fern-covered bank."
+        }
+      ],
+      "subtitle": "森林溪流 · 2 长镜头 / 6 个亮点",
+      "pilot": true,
+      "group": "Lost Man Creek"
+    },
+    {
+      "id": "coastal-surf",
+      "title": "Freshwater Beach",
+      "source": "https://www.nps.gov/redw/learn/photosmultimedia/audiodescribedvideos.htm",
+      "credit": "National Park Service / Gregory Litten",
+      "license": "Public domain (National Park Service)",
+      "audio": {
+        "file": "assets/audio-v2/a/redwood_wave.mp4",
+        "start": 32
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/a/redwood_wave.mp4",
+          "start": 32,
+          "duration": 6,
+          "note": "Hold on the bay, with a grassy headland beyond the wide surf field."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 40,
+          "duration": 6,
+          "note": "Hold on bands of surf rolling toward the open sand in warm light."
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/a/redwood_wave.mp4",
+          "start": 32,
+          "duration": 2.5,
+          "note": "Establish the beach and the headland beyond."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 15,
+          "duration": 2,
+          "note": "Bring the viewpoint down to the sunlit driftwood and sand."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 29.5,
+          "duration": 2,
+          "note": "Follow the white edge of the wash as it spreads across the sand."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 42,
+          "duration": 2.5,
+          "note": "Look out to the rolling surf in warm light."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 53.25,
+          "duration": 3,
+          "note": "Close with the sunlit sea behind dark driftwood and a quiet seated figure."
+        }
+      ],
+      "subtitle": "海浪与沙滩 · 2 长镜头 / 5 个亮点",
+      "pilot": true,
+      "group": "Freshwater Beach"
+    },
+    {
+      "id": "redwood-prairie-creek-flow",
+      "group": "Prairie Creek Redwoods",
+      "title": "Prairie Creek riffles",
+      "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+      "credit": "NPS / G. Litten",
+      "license": "NPS B-roll, free to use for any media project",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/a/prairie.mp4",
+        "start": 47
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/a/prairie.mp4",
+          "start": 6,
+          "duration": 6
+        },
+        {
+          "file": "assets/audio-v2/a/prairie.mp4",
+          "start": 48,
+          "duration": 6
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/a/prairie.mp4",
+          "start": 7,
+          "duration": 2
+        },
+        {
+          "file": "montage/a/creek_redwood.mp4",
+          "start": 8,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie.mp4",
+          "start": 23,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 103,
+          "duration": 2
+        },
+        {
+          "file": "montage/a/creek_canopy.mp4",
+          "start": 3,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie.mp4",
+          "start": 51,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "redwood-prairie-logjams",
+      "group": "Prairie Creek Redwoods",
+      "title": "Prairie Creek logjams",
+      "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+      "credit": "NPS / G. Litten",
+      "license": "NPS B-roll, free to use for any media project",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/a/prairie_wood.mp4",
+        "start": 96
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 96,
+          "duration": 6
+        },
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 127,
+          "duration": 6
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 97,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 30,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 54,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 76,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 153,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 129,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "redwood-revelation-trail-canopy",
+      "group": "Prairie Creek Redwoods",
+      "title": "Revelation Trail canopy",
+      "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+      "credit": "NPS / G. Litten",
+      "license": "NPS B-roll, free to use for any media project",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/a/revelation2.mp4",
+        "start": 10
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/a/revelation1.mp4",
+          "start": 6,
+          "duration": 6
+        },
+        {
+          "file": "assets/audio-v2/a/revelation2.mp4",
+          "start": 16,
+          "duration": 6
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/a/revelation1.mp4",
+          "start": 7,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/revelation2.mp4",
+          "start": 30,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/revelation1.mp4",
+          "start": 66,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/revelation2.mp4",
+          "start": 61,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/revelation1.mp4",
+          "start": 39,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/revelation2.mp4",
+          "start": 18,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "redwood-prairie-creek-to-canopy",
+      "group": "Prairie Creek Redwoods",
+      "title": "Creekside redwoods",
+      "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+      "credit": "NPS / G. Litten",
+      "license": "NPS B-roll, free to use for any media project",
+      "pilot": false,
+      "audio": {
+        "file": "montage/a/creek_redwood.mp4",
+        "start": 13
+      },
+      "slow": [
+        {
+          "file": "montage/a/creek_redwood.mp4",
+          "start": 14,
+          "duration": 4
+        },
+        {
+          "file": "montage/a/creek_canopy.mp4",
+          "start": 19,
+          "duration": 4
+        },
+        {
+          "file": "assets/audio-v2/a/revelation1.mp4",
+          "start": 71,
+          "duration": 4
+        }
+      ],
+      "fast": [
+        {
+          "file": "montage/a/creek_redwood.mp4",
+          "start": 15,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 8,
+          "duration": 2
+        },
+        {
+          "file": "montage/a/creek_canopy.mp4",
+          "start": 20,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/revelation2.mp4",
+          "start": 39,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/revelation1.mp4",
+          "start": 31,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/revelation1.mp4",
+          "start": 73,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "yellowstone-morning-fog",
+      "group": "yellowstone",
+      "title": "Morning Fog in Yellowstone",
+      "source": "https://www.nps.gov/media/video/view.htm?id=B81C04A3-155D-451F-67E109B6D4E47DC3",
+      "credit": "NPS / Neal Herbert and Jennifer Jerrett",
+      "license": "Public domain",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/b/fog.mp4",
+        "start": 17
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 11,
+          "duration": 4
+        },
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 17.5,
+          "duration": 4
+        },
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 47.5,
+          "duration": 4
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 5,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 11,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 18,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 30,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 42,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 48,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "yellowstone-lower-geyser-basin",
+      "group": "yellowstone",
+      "title": "Lower Geyser Basin at Sunset",
+      "source": "https://www.nps.gov/media/video/view.htm?id=003D2740-6ECE-46B5-976D-DF5EFE811A67",
+      "credit": "NPS / Neal Herbert",
+      "license": "Public domain",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/b/fountainraw.mp4",
+        "start": 8,
+        "source": "https://www.nps.gov/media/video/view.htm?id=FEF730F4-155D-451F-675352504BCD06D3"
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 17,
+          "duration": 4
+        },
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 34,
+          "duration": 4
+        },
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 43,
+          "duration": 4
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 8,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 18,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 27,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 35,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 44,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/spring.mp4",
+          "start": 53,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "acadia-rocky-shore",
+      "group": "acadia",
+      "title": "Acadia’s Rocky Shore",
+      "source": "https://npgallery.nps.gov/AssetDetail/6fc09aec-7fc2-47ed-b8cc-e1b10861dd3e",
+      "credit": "NPS Video (coastal B-roll), NPS / Kat Gardiner (Frenchman Bay), NPS / Kate Petrie (Schoodic Point)",
+      "license": "Public domain",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/b/foam.mp4",
+        "start": 32,
+        "source": "https://www.nps.gov/media/video/view.htm?id=602D6723-FCC0-BB24-6B3A0620E1EA03E0"
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/b/bay.mp4",
+          "start": 32,
+          "duration": 6
+        },
+        {
+          "file": "assets/audio-v2/b/foam.mp4",
+          "start": 33,
+          "duration": 6
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/b/bay.mp4",
+          "start": 34,
+          "duration": 2
+        },
+        {
+          "file": "montage/b/coastal.mp4",
+          "start": 5.35,
+          "duration": 2
+        },
+        {
+          "file": "montage/b/coastal.mp4",
+          "start": 14.5,
+          "duration": 2
+        },
+        {
+          "file": "montage/b/coastal.mp4",
+          "start": 21.3,
+          "duration": 2
+        },
+        {
+          "file": "montage/b/coastal.mp4",
+          "start": 27.2,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/foam.mp4",
+          "start": 35,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "yellowstone-floodwater",
+      "group": "yellowstone",
+      "title": "Yellowstone Floodwater",
+      "source": "https://www.nps.gov/media/video/view.htm?id=62FEFC5A-F12D-44BA-AC26-AE6ACDA14AA0",
+      "credit": "NPS / Jacob W. Frank",
+      "license": "Public domain",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/b/flood.mp4",
+        "start": 9
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 14,
+          "duration": 6
+        },
+        {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 63,
+          "duration": 6
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 16,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 27,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 43,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 59,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 64,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 76,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "grand-canyon-bright-angel-montage",
+      "group": "Grand Canyon",
+      "title": "Bright Angel Creek",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd24.htm",
+      "credit": "National Park Service / Grand Canyon National Park, including Rader Lane",
+      "license": "Public domain (National Park Service Grand Canyon B-roll archive)",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/a/bright_fall.mp4",
+        "start": 8
+      },
+      "slow": [
+        {
+          "file": "montage/c/bright_detail.mp4",
+          "start": 7,
+          "duration": 6
+        },
+        {
+          "file": "montage/c/bright_powell.mp4",
+          "start": 39,
+          "duration": 6
+        }
+      ],
+      "fast": [
+        {
+          "file": "montage/c/bright_detail.mp4",
+          "start": 7,
+          "duration": 2
+        },
+        {
+          "file": "montage/c/bright_powell.mp4",
+          "start": 12,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/bright_fall.mp4",
+          "start": 38,
+          "duration": 2
+        },
+        {
+          "file": "montage/c/bright_camp.mp4",
+          "start": 8,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/a/bright_winter.mp4",
+          "start": 41,
+          "duration": 2
+        },
+        {
+          "file": "montage/c/bright_powell.mp4",
+          "start": 39,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "kilauea-lower-east-rift",
+      "group": "Kīlauea Volcano",
+      "title": "2018 Lower East Rift Zone Eruption",
+      "source": "https://www.usgs.gov/news/featured-story/kilauea-volcano-erupts",
+      "credit": "U.S. Geological Survey / Hawaiian Volcano Observatory",
+      "license": "Public domain per USGS media entries",
+      "pilot": false,
+      "audio": {
+        "file": "assets/audio-v2/c/lava2052.mp4",
+        "start": 11
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/c/lava2052.mp4",
+          "start": 11,
+          "duration": 6
+        },
+        {
+          "file": "assets/audio-v2/c/lava2053.mp4",
+          "start": 12,
+          "duration": 6
+        }
+      ],
+      "fast": [
+        {
+          "file": "montage/c/lava2013.mp4",
+          "start": 33,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/c/lava2052.mp4",
+          "start": 11,
+          "duration": 2
+        },
+        {
+          "file": "assets/audio-v2/c/lava2053.mp4",
+          "start": 12,
+          "duration": 2
+        },
+        {
+          "file": "montage/c/lava2064.mp4",
+          "start": 13,
+          "duration": 2
+        },
+        {
+          "file": "montage/c/lava2065.mp4",
+          "start": 14,
+          "duration": 2
+        },
+        {
+          "file": "montage/c/lava2045.mp4",
+          "start": 20,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "pictured-rocks-lake-superior",
+      "group": "Pictured Rocks National Lakeshore",
+      "title": "Lake Superior Shoreline",
+      "source": "https://www.nps.gov/piro/learn/photosmultimedia/socialmedia.htm",
+      "credit": "National Park Service / Pictured Rocks National Lakeshore",
+      "license": "Official NPS park-produced clips, presumed U.S. government public domain based on attribution. Item pages provide general DOI usage guidance.",
+      "pilot": false,
+      "audio": {
+        "file": "montage/c/piro_miners.mp4",
+        "start": 2
+      },
+      "slow": [
+        {
+          "file": "montage/c/piro_miners.mp4",
+          "start": 2,
+          "duration": 6,
+          "rotation": 90
+        },
+        {
+          "file": "montage/c/piro_castle.mp4",
+          "start": 3,
+          "duration": 6,
+          "rotation": 90
+        }
+      ],
+      "fast": [
+        {
+          "file": "montage/c/piro_sand.mp4",
+          "start": 2,
+          "duration": 2.4,
+          "rotation": 90
+        },
+        {
+          "file": "montage/c/piro_hurricane.mp4",
+          "start": 2,
+          "duration": 2.4,
+          "rotation": 90
+        },
+        {
+          "file": "montage/c/piro_miners.mp4",
+          "start": 2,
+          "duration": 2.4,
+          "rotation": 90
+        },
+        {
+          "file": "montage/c/piro_chapel.mp4",
+          "start": 2,
+          "duration": 2.4,
+          "rotation": 90
+        },
+        {
+          "file": "montage/c/piro_castle.mp4",
+          "start": 3,
+          "duration": 2.4,
+          "rotation": 90
+        }
+      ]
+    },
+    {
+      "id": "yosemite-waterfalls",
+      "group": "Yosemite",
+      "title": "Yosemite Valley Waterfalls",
+      "source": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "credit": "National Park Service, G. Edward Johnson (Upper Yosemite Falls), Matt Montagne (Yosemite Falls - Upper and Lower, including original ambient sound). Sources have been excerpted.",
+      "license": "NPS stock footage: public domain. G. Edward Johnson: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://commons.wikimedia.org/wiki/File:Yosemite_Upper_Falls_high_flow_Yosemite_CA_2023-07-13_14-42-17_1.webm. Matt Montagne: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://commons.wikimedia.org/wiki/File:Yosemite_Falls_-_Upper_and_Lower.ogv.",
+      "pilot": false,
+      "audio": {
+        "file": "montage/c/yos_montagne.ogv",
+        "start": 2
+      },
+      "slow": [
+        {
+          "file": "montage/c/yos_montagne.ogv",
+          "start": 2,
+          "duration": 6
+        },
+        {
+          "file": "assets/yosemite.mp4",
+          "start": 394,
+          "duration": 6
+        }
+      ],
+      "fast": [
+        {
+          "file": "montage/c/yos_montagne.ogv",
+          "start": 2,
+          "duration": 2
+        },
+        {
+          "file": "assets/yosemite.mp4",
+          "start": 394,
+          "duration": 2
+        },
+        {
+          "file": "assets/yosemite.mp4",
+          "start": 403.3,
+          "duration": 2
+        },
+        {
+          "file": "montage/c/yos_johnson.webm",
+          "start": 2,
+          "duration": 2
+        },
+        {
+          "file": "assets/yosemite.mp4",
+          "start": 409.3,
+          "duration": 2
+        },
+        {
+          "file": "assets/yosemite.mp4",
+          "start": 440.6,
+          "duration": 2
+        }
+      ]
+    }
+  ],
+  "downloads": {
+    "assets/audio-v2/a/bright_fall.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/a5de8318-6bcd-4e27-8f3f-7dfc4ec19605720p.mp4",
+    "assets/audio-v2/a/bright_winter.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/cc78fd7e-61cd-4b88-a495-31cca263e183720p.mp4",
+    "assets/audio-v2/a/prairie.mp4": "https://www.nps.gov/nps-audiovideo/legacy/redw/F310C36C-CDBA-04CF-9B98BD68EF3A4A6F/redw-prairiecreek_1280x720.mp4",
+    "assets/audio-v2/a/prairie_wood.mp4": "https://www.nps.gov/nps-audiovideo/legacy/redw/F48DB148-ADA8-ADC0-54EA49E734EADD0C/redw-woodydebrisprairiecreek_1280x720.mp4",
+    "assets/audio-v2/a/redwood_sunset.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/bed5ac9d-bdcd-4fc0-81c1-4f9e9b88a783720p.mp4",
+    "assets/audio-v2/a/redwood_wave.mp4": "https://www.nps.gov/nps-audiovideo/legacy/redw/74841CD8-A84E-0ABA-8CBC3C6FCCD5502C/redw-sneakerwave1minoriginal1280x720_1280x720.mp4",
+    "assets/audio-v2/a/revelation1.mp4": "https://www.nps.gov/nps-audiovideo/legacy/redw/F3FC6727-BE91-6A3E-9186A2B2BB8370E8/redw-RevelationTrailPrairieCreekRedwoods1_1280x720.mp4",
+    "assets/audio-v2/a/revelation2.mp4": "https://www.nps.gov/nps-audiovideo/legacy/redw/F423482C-E67F-9D00-30EB97C9C1CDDA2B/redw-RevelationTrailPrairieCreekRedwoods2_1280x720.mp4",
+    "assets/audio-v2/b/bay.mp4": "https://www.nps.gov/nps-audiovideo/legacy/acad/5CC65DC3-B8B6-B16D-4B4219E382268CD1/acad-FrenchmanBayViewKGardiner_1280x720.mp4",
+    "assets/audio-v2/b/flood.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/6c5f5741-1930-4ff6-9740-f24e571e4501720p.mp4",
+    "assets/audio-v2/b/foam.mp4": "https://www.nps.gov/nps-audiovideo/legacy/acad/602D6723-FCC0-BB24-6B3A0620E1EA03E0/acad-SeaFoamontheCoastKPetrie_1280x720.mp4",
+    "assets/audio-v2/b/fog.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/6fc6e1dc-6165-4345-9537-48dc77607e08720p.mp4",
+    "assets/audio-v2/b/fountainraw.mp4": "https://www.nps.gov/nps-audiovideo/legacy/yell/FEF730F4-155D-451F-675352504BCD06D3/yell-AA140101MXF_1280x720.mp4",
+    "assets/audio-v2/b/spring.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/a1ef4c5a-7b2b-4779-81fc-a2c4ba96b648720p.mp4",
+    "assets/audio-v2/c/lava2052.mp4": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-2052.mp4",
+    "assets/audio-v2/c/lava2053.mp4": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-2053.mp4",
+    "assets/bach.ogg": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier%2C_Book_1_-_01_Prelude_No._1_in_C_major%2C_BWV_846.ogg",
+    "assets/lost.mp4": "https://www.nps.gov/nps-audiovideo/legacy/redw/8AF3D83E-F14F-CA00-D55B626EDE6D3F45/redw-LostManCreek_1280x720.mp4",
+    "assets/yosemite.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+    "montage/a/creek_canopy.mp4": "https://www.nps.gov/nps-audiovideo/legacy/redw/F087D99A-A318-2DAF-174262B1B4AB228E/redw-Creektotreetoppan30secs_1280x720.mp4",
+    "montage/a/creek_redwood.mp4": "https://www.nps.gov/nps-audiovideo/legacy/redw/F2E1744E-F295-B2E5-52AF33C2205A8C9E/redw-PraireCreekandRedwood_1280x720.mp4",
+    "montage/b/coastal.mp4": "https://npgallery.nps.gov/GetAsset/6fc09aec-7fc2-47ed-b8cc-e1b10861dd3e/proxyhires",
+    "montage/c/bright_camp.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/2819c2c8-69a7-43c3-b462-21c5c6913979720p.mp4",
+    "montage/c/bright_detail.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/578767f6-db33-4547-953f-5c5b92ad150e720p.mp4",
+    "montage/c/bright_powell.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/0f135ece-2a07-48b0-8928-6d511eb3d966720p.mp4",
+    "montage/c/lava2013.mp4": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-2013.mp4",
+    "montage/c/lava2045.mp4": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-2045.mp4",
+    "montage/c/lava2064.mp4": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-2064.mp4",
+    "montage/c/lava2065.mp4": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-2065.mp4",
+    "montage/c/piro_castle.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/d21a4168-827e-4594-9f75-015c30c52a5b720p.mp4",
+    "montage/c/piro_chapel.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/10fefdb9-b1f2-4baf-a5c9-f9b975cfb81f720p.mp4",
+    "montage/c/piro_hurricane.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/305d9ad8-dfb1-4c04-8115-b28145e19ce8720p.mp4",
+    "montage/c/piro_miners.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/7dd1de57-aaac-4b38-8fbd-bc8fff1c2dfd720p.mp4",
+    "montage/c/piro_sand.mp4": "https://www.nps.gov/nps-audiovideo/audiovideo/80b5df46-29e0-4514-81fe-bae23dbb537a720p.mp4",
+    "montage/c/yos_johnson.webm": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d6/Yosemite_Upper_Falls_high_flow_Yosemite_CA_2023-07-13_14-42-17_1.webm/Yosemite_Upper_Falls_high_flow_Yosemite_CA_2023-07-13_14-42-17_1.webm.720p.vp9.webm",
+    "montage/c/yos_montagne.ogv": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Yosemite_Falls_-_Upper_and_Lower.ogv"
+  }
+}

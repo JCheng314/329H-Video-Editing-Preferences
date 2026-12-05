@@ -1,0 +1,10 @@
+{
+  "design_id": "43378aba289f48a15947f9867b48885020031d1772d220e4bcf3474009654c80",
+  "frozen_at_elapsed_seconds": -24094,
+  "source_sha256": {
+    "analysis.py": "eb647440c37b4a21eec14ee02756f9f6cf1f9e2d16583bca07e48cb243a2c8ef",
+    "judgments.py": "2bfa9b8ec63451b90980a29fbd715c4a02118be13b1112b8e367aa3a01232127",
+    "protocol.py": "312299c4621cbf8329f53d417ca4dacddd9f5942c53d32a57a7ccf53d409edb4"
+  },
+  "time_basis": "seconds_from_first_response"
+}

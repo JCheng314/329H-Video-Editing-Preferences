@@ -1,0 +1,156 @@
+\documentclass{article}
+\usepackage[preprint]{neurips_2025}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage{hyperref}
+\usepackage{url}
+\hypersetup{hidelinks,pdftitle={Learning Personal Video-Editing Preferences from Pairwise Feedback},pdfauthor={CS329H Solo Project}}
+\title{Learning Personal Video-Editing Preferences\\from Pairwise Feedback}
+\author{Author name\\CS329H, Stanford University\\Pre-analysis plan --- November 6, 2026}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\begin{document}
+\maketitle
+\begin{abstract}
+Small editing decisions can change whether a video feels appealing, yet a person's preferences over those decisions may be difficult to state directly. I propose a single-participant study that learns my preferences over pacing, color saturation, and music from comparisons of short edits. A feature-based Bradley--Terry model will estimate how these settings contribute to my choices. I will compare random query selection with a local D-optimal rule that uses approximate posterior uncertainty to choose the next comparison. Evaluation will use footage excluded from training and a fixed pool of judgments, allowing both methods to learn from the same available evidence. The study asks whether a simple model transfers across scenes and whether information-based selection improves prediction when feedback is limited. All procedures below are planned; no preference data or experimental results have been collected for this draft.
+\end{abstract}
+
+\section{Motivation and research questions}
+A video editor offers many adjustable settings, but an assistant still needs to know which settings a particular person prefers. Asking someone to specify numerical weights for pacing, color, and music is less natural than showing two versions and asking which one they would choose. This project studies whether those comparisons can support a small, interpretable editing assistant. The intended output is a model that ranks predefined edits for me, rather than an automatic video-generation system.
+
+The primary question is whether D-optimal selection learns my preferences more efficiently than random selection, measured by prediction on unseen source scenes at equal feedback budgets. A second question is whether three additive editing preferences transfer across footage at all. My directional hypothesis is that information-based selection will reduce held-out log loss at small budgets. However, balanced editing attributes, noisy judgments, or preferences that depend on content could leave little advantage over random selection. I will report such outcomes without changing the primary metric or selecting only favorable budgets.
+
+The project applies choice modeling and parameter learning from Lectures 2--5, Bayesian estimation from Lecture 6, and efficient elicitation from Lecture 7. Lecture 9 motivates the focus on an individual reward function. The mathematical tools are the Bradley--Terry likelihood, its curvature and Fisher information, and the matrix determinant lemma. One participant can establish a case study of my choices; it cannot establish population-level taste or an advantage over a population preference model.
+
+\section{Related work and positioning}
+\citet{bradley1952} model pairwise outcomes through differences in item strength. I will use the same logistic comparison structure, but make utility a linear function of known editing settings so predictions can extend to new clips. \citet{sadigh2017} learn reward functions from human comparisons and actively synthesize informative queries in robotics. Their work motivates learning from relative choices; this project instead selects from a fixed collection of video edits. \citet{biyik2018} develop batch active preference learning and study informative queries under practical collection constraints. I will use sequential selection and a simpler local information criterion, without importing their convergence guarantees. \citet{poddar2024} address divergent user preferences through personalized reward modeling. Their formulation motivates individual modeling, but this study has one participant, fixed attributes, and no neural policy training.
+
+The opportunity is a transparent test of familiar preference-learning methods in a controlled editing task. The contribution would be a reproducible editing-and-labeling protocol, a comparison of query policies, and an analysis of where an additive personal model succeeds or fails. I do not claim a new acquisition algorithm or that this editing application has not been studied before.
+
+\section{Video edits and preference collection}
+I will prepare 12 source scenes using footage I own or can redistribute and modify, plus two separate pilot scenes. Each scene will contain two related, non-narrative six-second shots. Eight 12-second versions will cross three binary treatments: slower versus faster cutting, muted versus vivid saturation, and music absent versus present. Slower cuts will concatenate the two shots; faster cuts will interleave their two-second segments. Both versions will use the same source frames and duration. This manipulation changes temporal order as well as cut frequency, so conclusions concern this editing recipe, not a pure causal effect of pacing.
+
+Color treatments will initially use saturation multipliers of 0.75 and 1.25. Every music-present version will use the same instrumental excerpt and loudness target; original audio will be removed in all versions. Resolution, frame rate, encoding, and duration will be fixed. The pilot will check playback, audio, treatment visibility, and workload. Changes will be documented and frozen before main collection; pilot judgments will not enter the analysis. Captions are outside the core scope.
+
+Before labeling, a fixed seed will assign eight scenes to the learning pool and four to the test set. Related footage will stay in one split. For each scene, I will select 12 of the 28 possible unordered edit pairs, including single-attribute contrasts for each setting and a balanced set of contrasts involving multiple settings. The exact pair manifest, orientation convention, and seed will be saved before choices are observed. This produces 96 pool judgments and 48 test judgments. Twelve later repeats will assess consistency, for a planned total of 156 judgments.
+
+The interface will ask: \emph{Which edit would I choose as the final version of this clip?} Left/right position will be randomized, setting names hidden, and viewing conditions kept consistent. I can still perceive the treatments, so this is not participant blinding. The core outcome is a forced binary choice, accompanied by a low-confidence flag. All valid choices, including low-confidence ones, will enter the primary analysis. Playback failures will be repaired and re-presented rather than treated as preferences. Labels will be collected in short, randomized sessions with timestamps; repeats will occur later and will not be used for fitting. Test responses will be stored separately and remain unavailable to development decisions.
+
+\section{Preference model and query policies}
+For an edit $v$, define the fixed feature vector $z(v)=(p(v),c(v),m(v))^\top\in\{-1,+1\}^3$: entries encode pacing, color, and music, with $+1$ denoting fast, vivid, and present. The unknown, fixed vector $w\in\R^3$ contains my preference weights. For comparison $i$, let $x_i=z(A_i)-z(B_i)\in\R^3$ be the fixed difference between its canonically ordered edits. A random response $Y_i=1$ means choosing $A_i$; $Y_i=0$ means choosing $B_i$. The model is
+\begin{equation}
+ r_w(v)=w^\top z(v),\quad q_i(w)=P(Y_i=1\mid x_i,w)=\sigma(w^\top x_i),\quad \sigma(t)=(1+e^{-t})^{-1}.
+\end{equation}
+Weights are assumed stable across scenes and sessions. Conditional on the displayed pairs and $w$, responses are modeled as independent. Under adaptive querying, the next response follows the stated probability conditional on the past and the selected pair. A common utility intercept cancels in $r_w(A_i)-r_w(B_i)$ and is omitted. Known feature coding fixes the input scale; coefficients describe predictive associations for the chosen treatments.
+
+\paragraph{Estimation and uncertainty.}
+For $n$ revealed labels $y_i\in\{0,1\}$, I will use a Gaussian prior $w\sim\mathcal N(0,\lambda^{-1}I_3)$, where $I_3$ is the identity matrix and $\lambda>0$ is prior precision. Bayes' rule multiplies the Bernoulli likelihood by the prior. Taking negative logarithms and dropping constants gives the maximum a posteriori (MAP) objective
+\begin{equation}
+ J_n(w)=\sum_{i=1}^n\left[\log(1+e^{w^\top x_i})-y_iw^\top x_i\right]+\frac{\lambda}{2}w^\top w.
+\end{equation}
+The equivalent likelihood contribution before simplification is $-y_i\log q_i-(1-y_i)\log(1-q_i)$. Let $\nabla J_n\in\R^3$ denote the gradient and $\nabla^2J_n\in\R^{3\times3}$ the Hessian (the matrix of second derivatives). Differentiation uses $\sigma'(t)=\sigma(t)(1-\sigma(t))$ and gives
+\begin{equation}
+ \nabla J_n=\sum_i(q_i-y_i)x_i+\lambda w,\qquad
+ \nabla^2J_n=\lambda I_3+\sum_iq_i(1-q_i)x_ix_i^\top.
+\end{equation}
+For any nonzero $h\in\R^3$, with $\|h\|$ its Euclidean norm, the Hessian quadratic form is $\lambda\|h\|^2+\sum_iq_i(1-q_i)(h^\top x_i)^2>0$. Thus the objective is strictly convex. Its nonnegative likelihood terms and quadratic penalty make it grow without bound as $\|w\|\to\infty$, so a unique finite minimizer $\hat w_n$ exists. Regularized existence does not imply that sparse data identify each preference well.
+
+A Laplace approximation will use $\mathcal N(\hat w_n,\Sigma_n)$, with precision $\Lambda_n=\Sigma_n^{-1}$ equal to the Hessian above at $\hat w_n$. Probabilities and curvature will be recomputed after every refit. These matrices are $3\times3$; the positive prior makes them invertible. Primary precision is $\lambda=1$; $0.1$ and $10$ are prespecified sensitivity analyses, not values selected using test performance. Predictions will use $\sigma(\hat w_n^\top x)$ for both policies; posterior uncertainty is used for acquisition.
+
+\paragraph{Query selection.}
+Both policies start with the same three single-attribute comparisons, one per attribute. For an unused candidate with difference $x\in\R^3$, define $q=\sigma(\hat w_n^\top x)$ and $a=q(1-q)$. Its local expected Fisher information is $axx^\top$: the likelihood score is $(Y-q)x$, and $\E[(Y-q)^2\mid x,w]=q(1-q)$. D-optimal selection maximizes
+\begin{equation}
+ g_n(x)=\log\det(\Lambda_n+axx^\top)-\log\det\Lambda_n
+       =\log\left(1+a x^\top\Sigma_n x\right).
+\end{equation}
+The equality follows from the matrix determinant lemma, $\det(M+uv^\top)=\det(M)(1+v^\top M^{-1}u)$ for invertible $M\in\R^{3\times3}$ and $u,v\in\R^3$, with $M=\Lambda_n$, $u=ax$, and $v=x$. The rule rewards uncertain outcomes in poorly measured parameter directions. It is a local, greedy surrogate, not exact expected posterior information gain or a guarantee of superior prediction. The baseline samples uniformly from unused pool comparisons. Neither policy sees unrevealed labels; a pair can be queried only once per run. Appendix A supplies the intermediate calculations.
+
+\section{Evaluation and interpretation}
+I will collect a fixed pool of responses before replaying either policy. Each query reveals a stored label, permitting fair comparisons using the same evidence. Replay does not reduce this study's actual annotation cost or model preference changes induced by adaptive presentation order. I will run 50 matched seeds, sharing each seed's initial three queries across policies and randomizing D-optimal ties. Budgets are $6,12,24,48,72,96$ labels; the final budget is a common-data implementation check.
+
+The primary outcome is mean test log loss, $-[y\log\hat q+(1-y)\log(1-\hat q)]$ averaged over the 48 test comparisons, where $\hat q$ is the fitted probability of choosing the canonically first edit and natural logarithms are used. The primary contrast is random-policy loss minus D-optimal loss, averaged equally over the five budgets below 96 and then over seeds. Positive values favor D-optimal selection. Secondary outputs are accuracy (a predicted probability of exactly $0.5$ receives half credit), per-scene losses, weight estimates and approximate uncertainty, repeat-choice agreement, and illustrative failures. The uninformative probability $0.5$ is a fixed prediction baseline.
+
+I will plot learning curves with seed-variation bands and report each held-out scene separately. Seeds vary query order, not participants or independently collected datasets; four test scenes do not support strong population inference. I will avoid significance claims based on treating pairs or seeds as independent people. Test labels will be opened only after the protocol and code are frozen, and will not guide feature selection, tuning, or stopping. Unplanned analyses will be labeled exploratory.
+
+The three-weight model and two policies are the required scope. If time permits, a prespecified secondary model will append the feature $p(v)m(v)$ and a fourth weight, allowing a pacing--music interaction. It will use the same splits, prior precision, budgets, and metrics, with $I_4$ replacing $I_3$. A gain on held-out scenes would suggest one useful departure from additivity, not a universal interaction.
+
+\section{Feasibility, risks, and milestones}
+I will create the edits, provide the judgments, implement the methods, and write the report. Reusable scripts will produce edits; fitting involves three or four parameters and should be feasible on a laptop without paid model calls or GPU training. Runtime will be measured. Main risks are annotation workload, fatigue, and content-dependent preferences. Excluded pilot scenes will check workload; short sessions and repeats will diagnose response variability. If preferences transfer poorly or active selection fails, the report will analyze those outcomes rather than expand features after seeing test results. The small source collection, one participant, forced choices, and fixed music track limit interpretation.
+
+\begin{center}
+\begin{tabular}{p{0.18\linewidth}p{0.75\linewidth}}
+\toprule
+Dates (2026) & Planned milestone\\
+\midrule
+Nov 5--11 & Finalize the plan; prepare pilot scenes; freeze editing recipes, split, pair manifest, and labeling instructions.\\
+Nov 12--18 & Render edits; collect judgments and later repeats; implement MAP fitting and acquisition; verify methods with synthetic choices.\\
+Nov 19--25 & Freeze evaluation code; complete replay runs and sensitivity analyses; inspect held-out predictions and prepare figures.\\
+Nov 26--Dec 3 & Write the manuscript; document limitations; verify a clean reproduction; submit the PDF and repository/code archive by Dec 3.\\
+\bottomrule
+\end{tabular}
+\end{center}
+I will record protocol changes made before main collection. Deliverables will include edit configurations and a source manifest, versioned labels, fixed seeds, pinned dependencies, a quickstart, and scripts regenerating every figure. Footage and music will be redistributed only when permitted; otherwise acquisition instructions will be provided. Analysis code and synthetic example data will remain runnable independently of those assets.
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+\clearpage
+\appendix
+\section{Self-contained derivations for the planned methods}
+\subsection{Likelihood and a unique MAP estimate}
+Fix feature differences $x_i\in\R^d$, binary labels $y_i\in\{0,1\}$ for $i=1,\ldots,n$, and precision $\lambda>0$; $d=3$ in the main model and $d=4$ in the interaction model. The unknown parameter is $w\in\R^d$; $I_d$ denotes the $d\times d$ identity matrix, and $\|w\|=(\sum_{j=1}^dw_j^2)^{1/2}$ is the Euclidean norm. Define $t_i=w^\top x_i$ and $q_i=\sigma(t_i)=e^{t_i}/(1+e^{t_i})$. Under conditionally independent Bernoulli responses, the likelihood is $\prod_iq_i^{y_i}(1-q_i)^{1-y_i}$. For adaptive queries, this is the response likelihood conditional on each realized history: the query rule introduces no extra unknown-$w$ factor when it depends only on observed history and independent randomization.
+\begin{enumerate}
+\item \textbf{Expand one log likelihood.} Since $\log q_i=t_i-\log(1+e^{t_i})$ and $\log(1-q_i)=-\log(1+e^{t_i})$,
+\begin{align*}
+\ell_i(w)&=y_i\log q_i+(1-y_i)\log(1-q_i)\\
+&=y_it_i-y_i\log(1+e^{t_i})-(1-y_i)\log(1+e^{t_i})\\
+&=y_it_i-\log(1+e^{t_i}).
+\end{align*}
+\item \textbf{Add the prior.} The density of $\mathcal N(0,\lambda^{-1}I_d)$ is proportional to $\exp(-\lambda w^\top w/2)$. Taking the negative logarithm of likelihood times prior gives $J_n(w)=\sum_i[\log(1+e^{t_i})-y_it_i]+\lambda w^\top w/2$, up to a constant independent of $w$.
+\item \textbf{Differentiate.} The derivative of $\log(1+e^t)$ is $e^t/(1+e^t)=\sigma(t)$ and $\nabla_wt_i=x_i$. Moreover,
+\[
+\sigma'(t)=\frac{e^t(1+e^t)-e^{2t}}{(1+e^t)^2}
+=\frac{e^t}{(1+e^t)^2}=\sigma(t)(1-\sigma(t)).
+\]
+Hence $\nabla J_n=\sum_i(q_i-y_i)x_i+\lambda w$ and $\nabla^2J_n=\sum_iq_i(1-q_i)x_ix_i^\top+\lambda I_d$.
+\item \textbf{Establish existence and uniqueness.} Each negative log likelihood is nonnegative, so $J_n(w)\geq\lambda\|w\|^2/2\to\infty$ as $\|w\|\to\infty$. Outside a sufficiently large ball the objective exceeds $J_n(0)$; on the closed ball continuity gives an attained minimum. For any nonzero $h\in\R^d$,
+\[
+h^\top\nabla^2J_nh=\lambda\sum_{j=1}^d h_j^2+\sum_iq_i(1-q_i)(x_i^\top h)^2>0.
+\]
+Strict convexity rules out distinct minimizers. The Laplace covariance is the inverse Hessian at the unique minimizer; this does not assert that the exact posterior is Gaussian.
+\end{enumerate}
+
+\subsection{Fisher information for one comparison}
+\textbf{Claim and assumptions.} For fixed $x,w\in\R^d$, assume $Y\mid x,w\sim\operatorname{Bernoulli}(q)$ with $q=\sigma(w^\top x)$. The expected outer product of the likelihood score is $\mathcal I_x(w)=q(1-q)xx^\top$.
+\begin{enumerate}
+\item The preceding expansion gives $\ell(w;Y,x)=Yw^\top x-\log(1+e^{w^\top x})$ and score $s=\nabla_w\ell=(Y-q)x\in\R^d$.
+\item Conditional on $x,w$, both $x$ and $q$ are fixed. Since $Y^2=Y$ and $\E[Y\mid x,w]=q$,
+\begin{align*}
+\E[(Y-q)^2\mid x,w]
+&=\E[Y^2\mid x,w]-2q\E[Y\mid x,w]+q^2\\
+&=q-2q^2+q^2=q(1-q).
+\end{align*}
+\item Taking the transpose yields $ss^\top=(Y-q)^2xx^\top$. Pulling the fixed matrix out of the expectation gives $\E[ss^\top\mid x,w]=q(1-q)xx^\top$. Differentiating the score also gives $-\nabla_w^2\ell=q(1-q)xx^\top$.
+\end{enumerate}
+The scalar factor satisfies $q(1-q)=1/4-(q-1/2)^2\leq1/4$, with equality only at $q=1/2$. This does not alone optimize matrix information: $x=0$ gives no information even at $q=1/2$, and collinear comparisons leave orthogonal directions unmeasured by the likelihood.
+
+\subsection{Determinant identity and D-optimal acquisition}
+\textbf{Claim and assumptions.} Let $\Lambda\in\R^{d\times d}$ be symmetric positive definite, define $\Sigma=\Lambda^{-1}$, and fix $x\in\R^d$ and $a\geq0$. Then
+\[
+\log\det(\Lambda+axx^\top)-\log\det\Lambda=\log(1+a x^\top\Sigma x).
+\]
+\begin{enumerate}
+\item \textbf{Establish the rank-one identity.} For $u,v\in\R^d$, column $j$ of $I_d+uv^\top$ is $e_j+v_ju$, with $e_j$ the $j$th coordinate vector. Expand the determinant by multilinearity in columns. The term containing only coordinate columns is 1. Terms with $u$ in two or more columns vanish because those columns are proportional. Replacing only column $j$ contributes $v_ju_j$: in $u=\sum_k u_ke_k$, terms $k\ne j$ duplicate another coordinate column. Thus $\det(I_d+uv^\top)=1+\sum_jv_ju_j=1+v^\top u$.
+\item \textbf{Factor the update.} Since $\Lambda\Sigma=I_d$,
+\[
+\Lambda+axx^\top=\Lambda(I_d+a\Sigma xx^\top).
+\]
+Multiplicativity of determinants and the identity above, with $u=a\Sigma x$ and $v=x$, imply
+\[
+\det(\Lambda+axx^\top)=\det\Lambda\,(1+a x^\top\Sigma x).
+\]
+\item \textbf{Take logarithms.} Positive definiteness gives $\det\Lambda>0$ and $x^\top\Sigma x\geq0$, so logarithms exist. Taking the logarithm of the product and subtracting $\log\det\Lambda$ establishes the claim.
+\end{enumerate}
+For acquisition, $a=q(1-q)$ is evaluated at the current MAP estimate. This scores a candidate while holding the local estimate fixed. After revealing a label, the algorithm refits and recomputes curvature; a stale rank-one update is not treated as the exact new posterior.
+\end{document}

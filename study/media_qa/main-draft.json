@@ -1,0 +1,125 @@
+{
+  "scenes": [
+    {
+      "scene": "redwood-prairie-creek-flow",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "6ad46134df00a37bf0aca0beba3a9235489eac0e0c49d68febfb6069a13cc39b",
+      "location_source_correlation": 0.9995,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "redwood-prairie-logjams",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "c2e58da86cde29283ecf38529370969a91e1fad6242964e60ec3e55d21b6894d",
+      "location_source_correlation": 0.9999,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "redwood-revelation-trail-canopy",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "c3f241a566f5a4634b64dec1f879a10cc19eb94fbaa75cf18e2d602331bf8093",
+      "location_source_correlation": 0.9696,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "redwood-prairie-creek-to-canopy",
+      "variants": 8,
+      "slow_shots": 3,
+      "fast_shots": 6,
+      "location_pcm_digest": "6410f6c23931889bb4e25f37139ad023f912af1c22c8e1131d2646cac7861c60",
+      "location_source_correlation": 0.999,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "yellowstone-morning-fog",
+      "variants": 8,
+      "slow_shots": 3,
+      "fast_shots": 6,
+      "location_pcm_digest": "53d0121b7422a124c22889ac06b4a692813e6d3a09d763c4a22866b53e743ef3",
+      "location_source_correlation": 0.9996,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "yellowstone-lower-geyser-basin",
+      "variants": 8,
+      "slow_shots": 3,
+      "fast_shots": 6,
+      "location_pcm_digest": "32c0a11d1a6761349cb8cf94ade69ef4d3abcff862f64ff65b3dac07d28745b1",
+      "location_source_correlation": 1.0,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "acadia-rocky-shore",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "78f70fae9bca2bebb1681fe58e2d885926dfc3983b0a8faf42575ef119e32c59",
+      "location_source_correlation": 0.995,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "yellowstone-floodwater",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "9756cd8629cf5eb2830ba9a1f55e3ab9a5df33d39e21214340d727e1700bdc7e",
+      "location_source_correlation": 0.999,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "grand-canyon-bright-angel-montage",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "1a1005c49e99821d21e553ecabce197ab75267e6ed9a4ffa4c9e01a06b6b1a8a",
+      "location_source_correlation": 0.9995,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "kilauea-lower-east-rift",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "515ec0283b41af2d81e4988c2977bd967ee33eb1554aad6e51b1569986e0fd2f",
+      "location_source_correlation": 0.9999,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "pictured-rocks-lake-superior",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 5,
+      "location_pcm_digest": "23731e07f874a50c2812e0af9ec98669c1729239d33a5d873d024383365859ab",
+      "location_source_correlation": 0.9997,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "yosemite-waterfalls",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "8ce6de5c83fd1c8c9d170f997f0a6043b17ac48229dd9cd652a46cec0608b767",
+      "location_source_correlation": 0.9974,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    }
+  ],
+  "variants_checked": 96
+}

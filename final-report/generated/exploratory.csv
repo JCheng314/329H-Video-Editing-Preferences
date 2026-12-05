@@ -1,0 +1,91 @@
+section,metric,value,note
+in_sample,log_loss,0.6306761844431155,
+in_sample,accuracy,0.65625,
+held_out,log_loss,0.8393275442089898,
+held_out,accuracy,0.4791666666666667,
+leave_one_scene_out,log_loss,0.6918125371078933,8 learning scenes
+leave_one_scene_out,accuracy,0.6302083333333334,8 learning scenes
+leave_one_scene_out,log_loss:acadia-rocky-shore,0.829755339946778,
+leave_one_scene_out,log_loss:grand-canyon-bright-angel-montage,0.8590883801695984,
+leave_one_scene_out,log_loss:kilauea-lower-east-rift,0.5226390631625982,
+leave_one_scene_out,log_loss:pictured-rocks-lake-superior,0.8653454628945365,
+leave_one_scene_out,log_loss:yellowstone-floodwater,0.7046581991407611,
+leave_one_scene_out,log_loss:yellowstone-lower-geyser-basin,0.5892872520542238,
+leave_one_scene_out,log_loss:yellowstone-morning-fog,0.6483120143208534,
+leave_one_scene_out,log_loss:yosemite-waterfalls,0.5154145851737956,
+choice_rate,Learning scenes:Faster recipe,0.4166666666666667,20/48
+choice_rate,Learning scenes:Higher saturation,0.5208333333333334,25/48
+choice_rate,Learning scenes:Bach soundtrack,0.2708333333333333,13/48
+choice_rate,Held-out scenes:Faster recipe,0.375,9/24
+choice_rate,Held-out scenes:Higher saturation,0.9166666666666666,22/24
+choice_rate,Held-out scenes:Bach soundtrack,0.75,18/24
+weights,learning:Faster recipe,-0.17652271018478877,
+weights,held_out_only:Faster recipe,-0.36950386206281466,exploratory; uses held-out labels
+weights,learning:Higher saturation,0.044229668982560304,
+weights,held_out_only:Higher saturation,1.2084596952849207,exploratory; uses held-out labels
+weights,learning:Bach soundtrack,-0.48733366955653,
+weights,held_out_only:Bach soundtrack,0.7054227349613555,exploratory; uses held-out labels
+viewing,first_pass_gaps,143,
+viewing,min_gap_s,13.0,
+viewing,median_gap_s,18.0,143 first-pass gaps
+viewing,gaps_below_two_clips,97,< 24 s
+viewing,gaps_below_15s,41,
+repeats,observed_agreement,0.75,9/12
+repeats,latent_preference_agreement_under_symmetric_flips,0.8535533905932737,Illustrative assumption-dependent transformation; no empirical upper bound.
+synthetic,1:random_minus_d_optimal,-0.011412517277993412,"One synthetic label draw, seed 7482"
+synthetic,1:full_log_loss,0.5822281926392397,"One synthetic label draw, seed 7482"
+synthetic,1:full_accuracy,0.6875,"One synthetic label draw, seed 7482"
+synthetic,0.1:random_minus_d_optimal,-0.14764865745011757,"One synthetic label draw, seed 7482"
+synthetic,0.1:full_log_loss,0.5817132265725259,"One synthetic label draw, seed 7482"
+synthetic,0.1:full_accuracy,0.6875,"One synthetic label draw, seed 7482"
+synthetic,10:random_minus_d_optimal,0.0029258274637270552,"One synthetic label draw, seed 7482"
+synthetic,10:full_log_loss,0.5894684993583704,"One synthetic label draw, seed 7482"
+synthetic,10:full_accuracy,0.6875,"One synthetic label draw, seed 7482"
+interaction_model,1:random_minus_d_optimal,0.010056506698333594,PAP secondary model
+interaction_model,1:full_log_loss,0.8491696734068488,PAP secondary model
+interaction_model,1:full_accuracy,0.4791666666666667,PAP secondary model
+interaction_model,1:pacing_x_soundtrack_weight,0.03969461203419502,PAP secondary model
+interaction_model,1:worst:trial-650c0a842117d308:choice_a,0,PAP secondary model
+interaction_model,1:worst:trial-650c0a842117d308:full_probability_a,0.795111164953432,PAP secondary model
+interaction_model,1:worst:trial-650c0a842117d308:Random_probability_a_at_24,0.7857879401981307,PAP secondary model
+interaction_model,1:worst:trial-650c0a842117d308:D-optimal_probability_a_at_24,0.8253370389163035,PAP secondary model
+interaction_model,1:worst:trial-1f1bd97ef51da730:choice_a,0,PAP secondary model
+interaction_model,1:worst:trial-1f1bd97ef51da730:full_probability_a,0.795111164953432,PAP secondary model
+interaction_model,1:worst:trial-1f1bd97ef51da730:Random_probability_a_at_24,0.7857879401981307,PAP secondary model
+interaction_model,1:worst:trial-1f1bd97ef51da730:D-optimal_probability_a_at_24,0.8253370389163035,PAP secondary model
+interaction_model,1:worst:trial-ff4989628df3a3c5:choice_a,0,PAP secondary model
+interaction_model,1:worst:trial-ff4989628df3a3c5:full_probability_a,0.7467124208665437,PAP secondary model
+interaction_model,1:worst:trial-ff4989628df3a3c5:Random_probability_a_at_24,0.7113987255074783,PAP secondary model
+interaction_model,1:worst:trial-ff4989628df3a3c5:D-optimal_probability_a_at_24,0.7474082852927708,PAP secondary model
+interaction_model,0.1:random_minus_d_optimal,-0.24112402462886418,PAP secondary model
+interaction_model,0.1:full_log_loss,0.8554940706768898,PAP secondary model
+interaction_model,0.1:full_accuracy,0.4791666666666667,PAP secondary model
+interaction_model,0.1:pacing_x_soundtrack_weight,0.044408696320732306,PAP secondary model
+interaction_model,0.1:worst:trial-650c0a842117d308:choice_a,0,PAP secondary model
+interaction_model,0.1:worst:trial-650c0a842117d308:full_probability_a,0.8009767717071336,PAP secondary model
+interaction_model,0.1:worst:trial-650c0a842117d308:Random_probability_a_at_24,0.8130012699213356,PAP secondary model
+interaction_model,0.1:worst:trial-650c0a842117d308:D-optimal_probability_a_at_24,0.8829505805890269,PAP secondary model
+interaction_model,0.1:worst:trial-1f1bd97ef51da730:choice_a,0,PAP secondary model
+interaction_model,0.1:worst:trial-1f1bd97ef51da730:full_probability_a,0.8009767717071336,PAP secondary model
+interaction_model,0.1:worst:trial-1f1bd97ef51da730:Random_probability_a_at_24,0.8130012699213356,PAP secondary model
+interaction_model,0.1:worst:trial-1f1bd97ef51da730:D-optimal_probability_a_at_24,0.8829505805890269,PAP secondary model
+interaction_model,0.1:worst:trial-ff4989628df3a3c5:choice_a,0,PAP secondary model
+interaction_model,0.1:worst:trial-ff4989628df3a3c5:full_probability_a,0.7536717919503494,PAP secondary model
+interaction_model,0.1:worst:trial-ff4989628df3a3c5:Random_probability_a_at_24,0.7361668149009986,PAP secondary model
+interaction_model,0.1:worst:trial-ff4989628df3a3c5:D-optimal_probability_a_at_24,0.7916326825979008,PAP secondary model
+interaction_model,10:random_minus_d_optimal,0.03134302724987832,PAP secondary model
+interaction_model,10:full_log_loss,0.8055440022214433,PAP secondary model
+interaction_model,10:full_accuracy,0.4791666666666667,PAP secondary model
+interaction_model,10:pacing_x_soundtrack_weight,0.009956358565663088,PAP secondary model
+interaction_model,10:worst:trial-650c0a842117d308:choice_a,0,PAP secondary model
+interaction_model,10:worst:trial-650c0a842117d308:full_probability_a,0.7482686107000425,PAP secondary model
+interaction_model,10:worst:trial-650c0a842117d308:Random_probability_a_at_24,0.6617642307119652,PAP secondary model
+interaction_model,10:worst:trial-650c0a842117d308:D-optimal_probability_a_at_24,0.6472648459774709,PAP secondary model
+interaction_model,10:worst:trial-1f1bd97ef51da730:choice_a,0,PAP secondary model
+interaction_model,10:worst:trial-1f1bd97ef51da730:full_probability_a,0.7482686107000425,PAP secondary model
+interaction_model,10:worst:trial-1f1bd97ef51da730:Random_probability_a_at_24,0.6617642307119652,PAP secondary model
+interaction_model,10:worst:trial-1f1bd97ef51da730:D-optimal_probability_a_at_24,0.6472648459774709,PAP secondary model
+interaction_model,10:worst:trial-ca60225e4bb5565e:choice_a,1,PAP secondary model
+interaction_model,10:worst:trial-ca60225e4bb5565e:full_probability_a,0.2976655279848506,PAP secondary model
+interaction_model,10:worst:trial-ca60225e4bb5565e:Random_probability_a_at_24,0.38346410958148097,PAP secondary model
+interaction_model,10:worst:trial-ca60225e4bb5565e:D-optimal_probability_a_at_24,0.38937298098184236,PAP secondary model

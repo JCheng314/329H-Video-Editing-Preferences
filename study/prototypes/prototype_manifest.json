@@ -1,0 +1,127 @@
+{
+  "audio_treatment": "shared-continuous-location-sound",
+  "scenes": [
+    {
+      "id": "creek",
+      "title": "Lost Man Creek",
+      "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+      "credit": "U.S. National Park Service, Redwood National and State Parks",
+      "license": "NPS archive permits free use of this HD footage for any media project.",
+      "audio": {
+        "file": "assets/lost.mp4",
+        "start": 174
+      },
+      "slow": [
+        {
+          "file": "assets/lost.mp4",
+          "start": 44,
+          "duration": 6,
+          "note": "Ferns and a mossy trunk frame the first glimpse of water."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 208,
+          "duration": 6,
+          "note": "The dark bend is framed by leaning trunks and a densely fern-covered bank."
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/lost.mp4",
+          "start": 44,
+          "duration": 2,
+          "note": "Ferns and a mossy trunk frame the first glimpse of water."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 66,
+          "duration": 2,
+          "note": "The winding channel opens between sunlit leaning trunks."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 118,
+          "duration": 2,
+          "note": "A wider view through straight redwoods places the creek in the forest."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 149,
+          "duration": 2,
+          "note": "A low view isolates the golden reflections and small surface ripples."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 179,
+          "duration": 2,
+          "note": "The view opens upstream past the gravel edge toward a sunlit bank."
+        },
+        {
+          "file": "assets/lost.mp4",
+          "start": 208,
+          "duration": 2,
+          "note": "The dark bend is framed by leaning trunks and a densely fern-covered bank."
+        }
+      ],
+      "subtitle": "森林溪流 · 2 长镜头 / 6 个亮点"
+    },
+    {
+      "id": "coastal-surf",
+      "title": "Freshwater Beach",
+      "source": "https://www.nps.gov/redw/learn/photosmultimedia/audiodescribedvideos.htm",
+      "credit": "National Park Service / Gregory Litten",
+      "license": "Public domain (National Park Service)",
+      "audio": {
+        "file": "assets/audio-v2/a/redwood_wave.mp4",
+        "start": 32
+      },
+      "slow": [
+        {
+          "file": "assets/audio-v2/a/redwood_wave.mp4",
+          "start": 32,
+          "duration": 6,
+          "note": "Hold on the bay, with a grassy headland beyond the wide surf field."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 40,
+          "duration": 6,
+          "note": "Hold on bands of surf rolling toward the open sand in warm light."
+        }
+      ],
+      "fast": [
+        {
+          "file": "assets/audio-v2/a/redwood_wave.mp4",
+          "start": 32,
+          "duration": 2.5,
+          "note": "Establish the beach and the headland beyond."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 15,
+          "duration": 2,
+          "note": "Bring the viewpoint down to the sunlit driftwood and sand."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 29.5,
+          "duration": 2,
+          "note": "Follow the white edge of the wash as it spreads across the sand."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 42,
+          "duration": 2.5,
+          "note": "Look out to the rolling surf in warm light."
+        },
+        {
+          "file": "assets/audio-v2/a/redwood_sunset.mp4",
+          "start": 53.25,
+          "duration": 3,
+          "note": "Close with the sunlit sea behind dark driftwood and a quiet seated figure."
+        }
+      ],
+      "subtitle": "海浪与沙滩 · 2 长镜头 / 5 个亮点"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Video editing study</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container heading">
+      <span class="course">CS329H</span>
+      <h1>Video editing study</h1>
+    </div>
+  </header>
+  <main class="container">
+    <p id="error" class="error" role="alert" hidden></p>
+    <section id="status" class="card message" aria-live="polite">
+      <h2 id="status-title">Opening the study</h2>
+      <p id="status-detail"></p>
+      <button id="resume" class="primary" hidden>Continue</button>
+    </section>
+    <section id="trial" hidden>
+      <div class="trial-heading">
+        <p id="progress-label" class="section-label"></p>
+        <progress id="progress" aria-labelledby="progress-label"></progress>
+      </div>
+      <div class="card player-card">
+        <h2>Which edit would you choose as the final version of this clip?</h2>
+        <div class="player">
+          <video id="player" playsinline preload="none" aria-label="Comparison video"></video>
+          <label id="playing" aria-live="polite"></label>
+        </div>
+        <div class="row">
+          <button id="play-both" class="primary">Play both edits</button>
+          <button id="pause-edit" type="button" hidden>Pause</button>
+          <button id="replay-a" type="button" hidden>Replay edit A</button>
+          <button id="replay-b" type="button" hidden>Replay edit B</button>
+        </div>
+        <p id="hint" class="muted" aria-live="polite">Watch both edits before choosing.</p>
+      </div>
+      <div class="card choice-card">
+        <div class="row">
+          <button id="choice-a" class="primary" disabled>Choose edit A</button>
+          <button id="choice-b" class="primary" disabled>Choose edit B</button>
+        </div>
+        <label class="checkbox"><input id="confidence" type="checkbox"> Low confidence</label>
+        <details id="issues">
+          <summary>Report a playback problem</summary>
+          <label for="issue-detail" class="muted">What happened? (optional)</label>
+          <input id="issue-detail" type="text" maxlength="500">
+          <button id="report-issue" type="button">Save issue and retry later</button>
+        </details>
+      </div>
+    </section>
+    <section id="feedback" class="card" hidden>
+      <h2>Pilot feedback</h2>
+      <form id="pilot-form">
+        <p>Mark each check that passed. Leave any issue unchecked and tell us what happened.</p>
+        <label class="checkbox"><input type="checkbox" name="playback"> Both edits played smoothly.</label>
+        <label class="checkbox"><input type="checkbox" name="pacing"> I could tell the two editing styles apart.</label>
+        <label class="checkbox"><input type="checkbox" name="color"> I could tell the two color treatments apart.</label>
+        <label class="checkbox"><input type="checkbox" name="audio"> The audio difference was clear, and the audible sound was at a comfortable volume.</label>
+        <label class="checkbox"><input type="checkbox" name="workload"> I can continue with this viewing and choice workflow.</label>
+        <label for="pilot-note" class="note-label">Notes (optional)</label>
+        <textarea id="pilot-note" rows="4" maxlength="1500"></textarea>
+        <button type="submit" class="primary">Save pilot feedback</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

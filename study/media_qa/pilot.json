@@ -1,0 +1,25 @@
+{
+  "scenes": [
+    {
+      "scene": "creek",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 6,
+      "location_pcm_digest": "d1d7a6213aa5be3e7cedce5736ecf116bdd9eb83a09739046a4dca5ba27661b3",
+      "location_source_correlation": 0.9996,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    },
+    {
+      "scene": "coastal-surf",
+      "variants": 8,
+      "slow_shots": 2,
+      "fast_shots": 5,
+      "location_pcm_digest": "73278324e2fc37974f533264994649303dcf6dfa08411349dd4b7678bb1b79b8",
+      "location_source_correlation": 1.0,
+      "music_pcm_digest": "c697c80aa404a3df8d361b347515ddd94d76e92f9b9ca0be382d4bff20097ddf",
+      "music_source_correlation": 1.0
+    }
+  ],
+  "variants_checked": 16
+}

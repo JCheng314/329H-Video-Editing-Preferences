@@ -1,0 +1,2288 @@
+{
+  "phase": "main",
+  "seed": 329,
+  "pilot_design_id": "9b27c0d8e3835714865d1d16c602688eea5612a612c909516fe9af639bcc719c",
+  "block_size": 24,
+  "repeat_delay_seconds": 3600,
+  "studied_sources": {
+    "music": {
+      "file": "assets/bach.ogg",
+      "start": 2,
+      "source": "https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_01_Prelude_No._1_in_C_major,_BWV_846.ogg",
+      "license": "CC0 1.0",
+      "credit": "Johann Sebastian Bach, Prelude in C major, BWV 846, performed by Kimiko Ishizaka"
+    },
+    "scenes": [
+      {
+        "id": "acadia-rocky-shore",
+        "group": "acadia",
+        "title": "Acadia’s Rocky Shore",
+        "source": "https://npgallery.nps.gov/AssetDetail/6fc09aec-7fc2-47ed-b8cc-e1b10861dd3e",
+        "credit": "NPS Video (coastal B-roll), NPS / Kat Gardiner (Frenchman Bay), NPS / Kate Petrie (Schoodic Point)",
+        "license": "Public domain",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/b/foam.mp4",
+          "start": 32,
+          "source": "https://www.nps.gov/media/video/view.htm?id=602D6723-FCC0-BB24-6B3A0620E1EA03E0"
+        },
+        "slow": [
+          {
+            "file": "assets/audio-v2/b/bay.mp4",
+            "start": 32,
+            "duration": 6
+          },
+          {
+            "file": "assets/audio-v2/b/foam.mp4",
+            "start": 33,
+            "duration": 6
+          }
+        ],
+        "fast": [
+          {
+            "file": "assets/audio-v2/b/bay.mp4",
+            "start": 34,
+            "duration": 2
+          },
+          {
+            "file": "montage/b/coastal.mp4",
+            "start": 5.35,
+            "duration": 2
+          },
+          {
+            "file": "montage/b/coastal.mp4",
+            "start": 14.5,
+            "duration": 2
+          },
+          {
+            "file": "montage/b/coastal.mp4",
+            "start": 21.3,
+            "duration": 2
+          },
+          {
+            "file": "montage/b/coastal.mp4",
+            "start": 27.2,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/foam.mp4",
+            "start": 35,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "grand-canyon-bright-angel-montage",
+        "group": "Grand Canyon",
+        "title": "Bright Angel Creek",
+        "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd24.htm",
+        "credit": "National Park Service / Grand Canyon National Park, including Rader Lane",
+        "license": "Public domain (National Park Service Grand Canyon B-roll archive)",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/a/bright_fall.mp4",
+          "start": 8
+        },
+        "slow": [
+          {
+            "file": "montage/c/bright_detail.mp4",
+            "start": 7,
+            "duration": 6
+          },
+          {
+            "file": "montage/c/bright_powell.mp4",
+            "start": 39,
+            "duration": 6
+          }
+        ],
+        "fast": [
+          {
+            "file": "montage/c/bright_detail.mp4",
+            "start": 7,
+            "duration": 2
+          },
+          {
+            "file": "montage/c/bright_powell.mp4",
+            "start": 12,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/bright_fall.mp4",
+            "start": 38,
+            "duration": 2
+          },
+          {
+            "file": "montage/c/bright_camp.mp4",
+            "start": 8,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/bright_winter.mp4",
+            "start": 41,
+            "duration": 2
+          },
+          {
+            "file": "montage/c/bright_powell.mp4",
+            "start": 39,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "kilauea-lower-east-rift",
+        "group": "Kīlauea Volcano",
+        "title": "2018 Lower East Rift Zone Eruption",
+        "source": "https://www.usgs.gov/news/featured-story/kilauea-volcano-erupts",
+        "credit": "U.S. Geological Survey / Hawaiian Volcano Observatory",
+        "license": "Public domain per USGS media entries",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/c/lava2052.mp4",
+          "start": 11
+        },
+        "slow": [
+          {
+            "file": "assets/audio-v2/c/lava2052.mp4",
+            "start": 11,
+            "duration": 6
+          },
+          {
+            "file": "assets/audio-v2/c/lava2053.mp4",
+            "start": 12,
+            "duration": 6
+          }
+        ],
+        "fast": [
+          {
+            "file": "montage/c/lava2013.mp4",
+            "start": 33,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/c/lava2052.mp4",
+            "start": 11,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/c/lava2053.mp4",
+            "start": 12,
+            "duration": 2
+          },
+          {
+            "file": "montage/c/lava2064.mp4",
+            "start": 13,
+            "duration": 2
+          },
+          {
+            "file": "montage/c/lava2065.mp4",
+            "start": 14,
+            "duration": 2
+          },
+          {
+            "file": "montage/c/lava2045.mp4",
+            "start": 20,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "pictured-rocks-lake-superior",
+        "group": "Pictured Rocks National Lakeshore",
+        "title": "Lake Superior Shoreline",
+        "source": "https://www.nps.gov/piro/learn/photosmultimedia/socialmedia.htm",
+        "credit": "National Park Service / Pictured Rocks National Lakeshore",
+        "license": "Official NPS park-produced clips, presumed U.S. government public domain based on attribution. Item pages provide general DOI usage guidance.",
+        "pilot": false,
+        "audio": {
+          "file": "montage/c/piro_miners.mp4",
+          "start": 2
+        },
+        "slow": [
+          {
+            "file": "montage/c/piro_miners.mp4",
+            "start": 2,
+            "duration": 6,
+            "rotation": 90
+          },
+          {
+            "file": "montage/c/piro_castle.mp4",
+            "start": 3,
+            "duration": 6,
+            "rotation": 90
+          }
+        ],
+        "fast": [
+          {
+            "file": "montage/c/piro_sand.mp4",
+            "start": 2,
+            "duration": 2.4,
+            "rotation": 90
+          },
+          {
+            "file": "montage/c/piro_hurricane.mp4",
+            "start": 2,
+            "duration": 2.4,
+            "rotation": 90
+          },
+          {
+            "file": "montage/c/piro_miners.mp4",
+            "start": 2,
+            "duration": 2.4,
+            "rotation": 90
+          },
+          {
+            "file": "montage/c/piro_chapel.mp4",
+            "start": 2,
+            "duration": 2.4,
+            "rotation": 90
+          },
+          {
+            "file": "montage/c/piro_castle.mp4",
+            "start": 3,
+            "duration": 2.4,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "id": "redwood-prairie-creek-flow",
+        "group": "Prairie Creek Redwoods",
+        "title": "Prairie Creek riffles",
+        "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+        "credit": "NPS / G. Litten",
+        "license": "NPS B-roll, free to use for any media project",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/a/prairie.mp4",
+          "start": 47
+        },
+        "slow": [
+          {
+            "file": "assets/audio-v2/a/prairie.mp4",
+            "start": 6,
+            "duration": 6
+          },
+          {
+            "file": "assets/audio-v2/a/prairie.mp4",
+            "start": 48,
+            "duration": 6
+          }
+        ],
+        "fast": [
+          {
+            "file": "assets/audio-v2/a/prairie.mp4",
+            "start": 7,
+            "duration": 2
+          },
+          {
+            "file": "montage/a/creek_redwood.mp4",
+            "start": 8,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie.mp4",
+            "start": 23,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 103,
+            "duration": 2
+          },
+          {
+            "file": "montage/a/creek_canopy.mp4",
+            "start": 3,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie.mp4",
+            "start": 51,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "redwood-prairie-creek-to-canopy",
+        "group": "Prairie Creek Redwoods",
+        "title": "Creekside redwoods",
+        "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+        "credit": "NPS / G. Litten",
+        "license": "NPS B-roll, free to use for any media project",
+        "pilot": false,
+        "audio": {
+          "file": "montage/a/creek_redwood.mp4",
+          "start": 13
+        },
+        "slow": [
+          {
+            "file": "montage/a/creek_redwood.mp4",
+            "start": 14,
+            "duration": 4
+          },
+          {
+            "file": "montage/a/creek_canopy.mp4",
+            "start": 19,
+            "duration": 4
+          },
+          {
+            "file": "assets/audio-v2/a/revelation1.mp4",
+            "start": 71,
+            "duration": 4
+          }
+        ],
+        "fast": [
+          {
+            "file": "montage/a/creek_redwood.mp4",
+            "start": 15,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 8,
+            "duration": 2
+          },
+          {
+            "file": "montage/a/creek_canopy.mp4",
+            "start": 20,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/revelation2.mp4",
+            "start": 39,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/revelation1.mp4",
+            "start": 31,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/revelation1.mp4",
+            "start": 73,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "redwood-prairie-logjams",
+        "group": "Prairie Creek Redwoods",
+        "title": "Prairie Creek logjams",
+        "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+        "credit": "NPS / G. Litten",
+        "license": "NPS B-roll, free to use for any media project",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/a/prairie_wood.mp4",
+          "start": 96
+        },
+        "slow": [
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 96,
+            "duration": 6
+          },
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 127,
+            "duration": 6
+          }
+        ],
+        "fast": [
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 97,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 30,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 54,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 76,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 153,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/prairie_wood.mp4",
+            "start": 129,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "redwood-revelation-trail-canopy",
+        "group": "Prairie Creek Redwoods",
+        "title": "Revelation Trail canopy",
+        "source": "https://www.nps.gov/redw/learn/photosmultimedia/broll.htm",
+        "credit": "NPS / G. Litten",
+        "license": "NPS B-roll, free to use for any media project",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/a/revelation2.mp4",
+          "start": 10
+        },
+        "slow": [
+          {
+            "file": "assets/audio-v2/a/revelation1.mp4",
+            "start": 6,
+            "duration": 6
+          },
+          {
+            "file": "assets/audio-v2/a/revelation2.mp4",
+            "start": 16,
+            "duration": 6
+          }
+        ],
+        "fast": [
+          {
+            "file": "assets/audio-v2/a/revelation1.mp4",
+            "start": 7,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/revelation2.mp4",
+            "start": 30,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/revelation1.mp4",
+            "start": 66,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/revelation2.mp4",
+            "start": 61,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/revelation1.mp4",
+            "start": 39,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/a/revelation2.mp4",
+            "start": 18,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "yellowstone-floodwater",
+        "group": "yellowstone",
+        "title": "Yellowstone Floodwater",
+        "source": "https://www.nps.gov/media/video/view.htm?id=62FEFC5A-F12D-44BA-AC26-AE6ACDA14AA0",
+        "credit": "NPS / Jacob W. Frank",
+        "license": "Public domain",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/b/flood.mp4",
+          "start": 9
+        },
+        "slow": [
+          {
+            "file": "assets/audio-v2/b/flood.mp4",
+            "start": 14,
+            "duration": 6
+          },
+          {
+            "file": "assets/audio-v2/b/flood.mp4",
+            "start": 63,
+            "duration": 6
+          }
+        ],
+        "fast": [
+          {
+            "file": "assets/audio-v2/b/flood.mp4",
+            "start": 16,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/flood.mp4",
+            "start": 27,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/flood.mp4",
+            "start": 43,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/flood.mp4",
+            "start": 59,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/flood.mp4",
+            "start": 64,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/flood.mp4",
+            "start": 76,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "yellowstone-lower-geyser-basin",
+        "group": "yellowstone",
+        "title": "Lower Geyser Basin at Sunset",
+        "source": "https://www.nps.gov/media/video/view.htm?id=003D2740-6ECE-46B5-976D-DF5EFE811A67",
+        "credit": "NPS / Neal Herbert",
+        "license": "Public domain",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/b/fountainraw.mp4",
+          "start": 8,
+          "source": "https://www.nps.gov/media/video/view.htm?id=FEF730F4-155D-451F-675352504BCD06D3"
+        },
+        "slow": [
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 17,
+            "duration": 4
+          },
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 34,
+            "duration": 4
+          },
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 43,
+            "duration": 4
+          }
+        ],
+        "fast": [
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 8,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 18,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 27,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 35,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 44,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/spring.mp4",
+            "start": 53,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "yellowstone-morning-fog",
+        "group": "yellowstone",
+        "title": "Morning Fog in Yellowstone",
+        "source": "https://www.nps.gov/media/video/view.htm?id=B81C04A3-155D-451F-67E109B6D4E47DC3",
+        "credit": "NPS / Neal Herbert and Jennifer Jerrett",
+        "license": "Public domain",
+        "pilot": false,
+        "audio": {
+          "file": "assets/audio-v2/b/fog.mp4",
+          "start": 17
+        },
+        "slow": [
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 11,
+            "duration": 4
+          },
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 17.5,
+            "duration": 4
+          },
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 47.5,
+            "duration": 4
+          }
+        ],
+        "fast": [
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 5,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 11,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 18,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 30,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 42,
+            "duration": 2
+          },
+          {
+            "file": "assets/audio-v2/b/fog.mp4",
+            "start": 48,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "id": "yosemite-waterfalls",
+        "group": "Yosemite",
+        "title": "Yosemite Valley Waterfalls",
+        "source": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+        "credit": "National Park Service, G. Edward Johnson (Upper Yosemite Falls), Matt Montagne (Yosemite Falls - Upper and Lower, including original ambient sound). Sources have been excerpted.",
+        "license": "NPS stock footage: public domain. G. Edward Johnson: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://commons.wikimedia.org/wiki/File:Yosemite_Upper_Falls_high_flow_Yosemite_CA_2023-07-13_14-42-17_1.webm. Matt Montagne: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://commons.wikimedia.org/wiki/File:Yosemite_Falls_-_Upper_and_Lower.ogv.",
+        "pilot": false,
+        "audio": {
+          "file": "montage/c/yos_montagne.ogv",
+          "start": 2
+        },
+        "slow": [
+          {
+            "file": "montage/c/yos_montagne.ogv",
+            "start": 2,
+            "duration": 6
+          },
+          {
+            "file": "assets/yosemite.mp4",
+            "start": 394,
+            "duration": 6
+          }
+        ],
+        "fast": [
+          {
+            "file": "montage/c/yos_montagne.ogv",
+            "start": 2,
+            "duration": 2
+          },
+          {
+            "file": "assets/yosemite.mp4",
+            "start": 394,
+            "duration": 2
+          },
+          {
+            "file": "assets/yosemite.mp4",
+            "start": 403.3,
+            "duration": 2
+          },
+          {
+            "file": "montage/c/yos_johnson.webm",
+            "start": 2,
+            "duration": 2
+          },
+          {
+            "file": "assets/yosemite.mp4",
+            "start": 409.3,
+            "duration": 2
+          },
+          {
+            "file": "assets/yosemite.mp4",
+            "start": 440.6,
+            "duration": 2
+          }
+        ]
+      }
+    ]
+  },
+  "trials": [
+    {
+      "id": "trial-3290fda73440159d",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 2,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-01676aa4bfe91a79",
+      "scene": "redwood-prairie-logjams",
+      "a": 6,
+      "b": 7,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-4f91e057d8559fa8",
+      "scene": "yosemite-waterfalls",
+      "a": 2,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-cc65895e79af8a70",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 2,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-3b63e7bea5c5e667",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 6,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-2cc630a8248363b1",
+      "scene": "redwood-prairie-logjams",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-9f30a35001038e02",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 1,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-04cebe58682e0cf6",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 0,
+      "b": 6,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-7d22c395ab7828af",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 1,
+      "b": 4,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-f1074656e34ab3fd",
+      "scene": "yosemite-waterfalls",
+      "a": 3,
+      "b": 5,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-e6f03ca1e414d1fb",
+      "scene": "yellowstone-morning-fog",
+      "a": 1,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-1f1bd97ef51da730",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 2,
+      "b": 7,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-2d26ed19fa985c8f",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 0,
+      "b": 6,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-560426699bb8cf6e",
+      "scene": "redwood-prairie-logjams",
+      "a": 0,
+      "b": 2,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-bc9734967baeeb61",
+      "scene": "yellowstone-floodwater",
+      "a": 6,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-6c95cd3d867c0071",
+      "scene": "kilauea-lower-east-rift",
+      "a": 0,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-ce17e8c5e61d584e",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 0,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-10a8f5149e7cf2d5",
+      "scene": "redwood-prairie-logjams",
+      "a": 3,
+      "b": 5,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-ff4989628df3a3c5",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 2,
+      "b": 3,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d23dc310a286bb85",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 1,
+      "b": 3,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-8c133dcee4d8a046",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 5,
+      "b": 6,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-6e0fd38e906ac4f0",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 4,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-302fbc220d978593",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 1,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-ccc6350814d0d208",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 2,
+      "b": 3,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-134631b47acc1f9a",
+      "scene": "yellowstone-floodwater",
+      "a": 1,
+      "b": 5,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-03e5059bf8a0a36e",
+      "scene": "yellowstone-floodwater",
+      "a": 0,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d2bd42c2e95fa1fb",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 0,
+      "b": 2,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d4e58da584256cbc",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 4,
+      "b": 7,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-f92702df2b78ceb9",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 1,
+      "b": 3,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-061c3667f8ffdda0",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 1,
+      "b": 3,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-7c90d087885e283a",
+      "scene": "yellowstone-floodwater",
+      "a": 1,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-626690fd7325f7d2",
+      "scene": "kilauea-lower-east-rift",
+      "a": 6,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-743b8ee85208f867",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 3,
+      "b": 5,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-57ea1b9131e1ddf9",
+      "scene": "acadia-rocky-shore",
+      "a": 6,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-9ae682c7421ecc36",
+      "scene": "kilauea-lower-east-rift",
+      "a": 0,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-69f497b9cf8d40de",
+      "scene": "yosemite-waterfalls",
+      "a": 2,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-3f91d0f342ccb75a",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 1,
+      "b": 5,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-a6281e811d10aa78",
+      "scene": "yellowstone-morning-fog",
+      "a": 6,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-14ff141aff3bf022",
+      "scene": "redwood-prairie-logjams",
+      "a": 4,
+      "b": 7,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-f9bd191bba715a06",
+      "scene": "acadia-rocky-shore",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-24012f97754ab956",
+      "scene": "yosemite-waterfalls",
+      "a": 4,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-b0f519f6a6f0f93c",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 5,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-331638f0b417b83c",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 2,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-66b0030f9ea239fc",
+      "scene": "yellowstone-morning-fog",
+      "a": 1,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d01c92b509ef19b5",
+      "scene": "yellowstone-morning-fog",
+      "a": 2,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-142eb09c7fafb938",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 3,
+      "b": 5,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-9509c5d2eb970a60",
+      "scene": "yellowstone-floodwater",
+      "a": 2,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-dc0c72ff29a61c37",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 0,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d316730c31562f98",
+      "scene": "acadia-rocky-shore",
+      "a": 2,
+      "b": 3,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-c2cdfb8fed1e0f76",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 3,
+      "b": 5,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-42606adc3a9ab768",
+      "scene": "yellowstone-floodwater",
+      "a": 0,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-77a1c0cc2de64e36",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 4,
+      "b": 7,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-a90c183bb3e094b0",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 1,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-3faa917a408e1467",
+      "scene": "acadia-rocky-shore",
+      "a": 0,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-e566a7b480e478d6",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 0,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-050c7a54739257ed",
+      "scene": "redwood-prairie-logjams",
+      "a": 5,
+      "b": 6,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-87323eca52e80c42",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 0,
+      "b": 2,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-05989859c09be6ee",
+      "scene": "yellowstone-morning-fog",
+      "a": 5,
+      "b": 6,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-ca60225e4bb5565e",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 5,
+      "b": 6,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-a2c1d8c3ecf859fe",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-fc9f042889d09c3b",
+      "scene": "yellowstone-morning-fog",
+      "a": 4,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-2ea30fbbf0efc1d1",
+      "scene": "redwood-prairie-logjams",
+      "a": 1,
+      "b": 5,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-664699babddee04c",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 0,
+      "b": 6,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-4db36729a19976db",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 4,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-f40d37ab8980d2d8",
+      "scene": "yosemite-waterfalls",
+      "a": 0,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-b8f99ad7d2895049",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 1,
+      "b": 5,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-81e6b45fc1f25554",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 2,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-8d4582ea9de8975e",
+      "scene": "kilauea-lower-east-rift",
+      "a": 0,
+      "b": 2,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d9adb96f5a86e418",
+      "scene": "yosemite-waterfalls",
+      "a": 0,
+      "b": 2,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-7acde67c9bcd44f2",
+      "scene": "acadia-rocky-shore",
+      "a": 1,
+      "b": 3,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-3a3fae8a51436575",
+      "scene": "yellowstone-floodwater",
+      "a": 4,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-e57638eb044567f2",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 0,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-7d108c843f138443",
+      "scene": "redwood-prairie-logjams",
+      "a": 0,
+      "b": 6,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-4b88660f3401befc",
+      "scene": "kilauea-lower-east-rift",
+      "a": 3,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d74dcaf793e8de22",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 0,
+      "b": 2,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-44ddc821485644d5",
+      "scene": "acadia-rocky-shore",
+      "a": 5,
+      "b": 6,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-9ea372e2d1868551",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 6,
+      "b": 7,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-7ad071dafc93c896",
+      "scene": "yellowstone-floodwater",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-c5cda643f18395d2",
+      "scene": "redwood-prairie-logjams",
+      "a": 1,
+      "b": 3,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-14d4385b1444d517",
+      "scene": "redwood-prairie-logjams",
+      "a": 2,
+      "b": 3,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-db5ecdcd8ed3aa39",
+      "scene": "yellowstone-floodwater",
+      "a": 2,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-e1e5533ae83801b8",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 6,
+      "b": 7,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-e8ea76b493e08f74",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 1,
+      "b": 5,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-edbedaa9bf90d3a3",
+      "scene": "acadia-rocky-shore",
+      "a": 0,
+      "b": 6,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-41d3b0c3a06db627",
+      "scene": "yosemite-waterfalls",
+      "a": 5,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-a23b10b18e1a2843",
+      "scene": "kilauea-lower-east-rift",
+      "a": 5,
+      "b": 6,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d247f4babd8a7ab9",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 2,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-60c7275e1541ce9f",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 3,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-0b8208f9ad114261",
+      "scene": "yellowstone-morning-fog",
+      "a": 0,
+      "b": 2,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-bd952d684562b40d",
+      "scene": "acadia-rocky-shore",
+      "a": 4,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-5448591263bc8648",
+      "scene": "kilauea-lower-east-rift",
+      "a": 4,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-cb7ded7b7d61eb32",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-5303d53ed0e05209",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 5,
+      "b": 6,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-f1ec17608c000b99",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 2,
+      "b": 7,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-b76ba2df8f17f7e0",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 4,
+      "b": 7,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-60e0f2e06f07007c",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 5,
+      "b": 6,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-faf37a77cb48b816",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-cfd962b5c096afc1",
+      "scene": "yellowstone-floodwater",
+      "a": 0,
+      "b": 2,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-94f09c2c1de3f9c2",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 6,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-b7c035784de37d9e",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 0,
+      "b": 6,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-0c61781c6de3b8de",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 1,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-cde6bd4d77b05dc2",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 0,
+      "b": 2,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-18c43003cecb0fb4",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 0,
+      "b": 4,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-4bc3ed0c1eab8225",
+      "scene": "redwood-prairie-logjams",
+      "a": 0,
+      "b": 4,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-53b94c452e55e224",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 0,
+      "b": 2,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-0737702e065947ba",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 3,
+      "b": 5,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-fb6f3772adae6191",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 4,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-0e88ffdd8adcb5ca",
+      "scene": "yosemite-waterfalls",
+      "a": 6,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-92ab87f797743a6e",
+      "scene": "kilauea-lower-east-rift",
+      "a": 2,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-311d269a74eeb036",
+      "scene": "kilauea-lower-east-rift",
+      "a": 1,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-1ab18b0e7f048a39",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 3,
+      "b": 5,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-3b3fe6b1777d3889",
+      "scene": "yosemite-waterfalls",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-68770f70ecac176a",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 1,
+      "b": 3,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-361b8e22a5d32913",
+      "scene": "redwood-prairie-logjams",
+      "a": 2,
+      "b": 7,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-1affaa583f3acf8b",
+      "scene": "acadia-rocky-shore",
+      "a": 0,
+      "b": 2,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-df231e6f34412657",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 0,
+      "b": 6,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-7c8ea12d2a69aded",
+      "scene": "acadia-rocky-shore",
+      "a": 3,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-7096985b4e9273d0",
+      "scene": "acadia-rocky-shore",
+      "a": 2,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-0bfe363575a16c4d",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 1,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-d14192d688bedd03",
+      "scene": "yosemite-waterfalls",
+      "a": 1,
+      "b": 3,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-15bd2d1a4ba716bc",
+      "scene": "yellowstone-morning-fog",
+      "a": 0,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-a575ca3d6b7ba8d4",
+      "scene": "kilauea-lower-east-rift",
+      "a": 2,
+      "b": 3,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-cafb02d9aca286cd",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 0,
+      "b": 4,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-eb3fdf987a08c2a4",
+      "scene": "kilauea-lower-east-rift",
+      "a": 1,
+      "b": 3,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-426d8581ba0548f6",
+      "scene": "yosemite-waterfalls",
+      "a": 1,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-25d989a23a2aa1fb",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 6,
+      "b": 7,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-1d7d21b84f0a2739",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 2,
+      "b": 3,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-f17173df5d80a39e",
+      "scene": "yellowstone-morning-fog",
+      "a": 1,
+      "b": 3,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-614269015ba06165",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 2,
+      "b": 7,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-86b2947b47903ec9",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-4098bee63309312b",
+      "scene": "yellowstone-floodwater",
+      "a": 3,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-c26af7b3e96f6af6",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 5,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-832a1dd4e7e6ef5b",
+      "scene": "yellowstone-morning-fog",
+      "a": 0,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-65788ca33356bf02",
+      "scene": "yellowstone-floodwater",
+      "a": 5,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-1130f52d920c57f6",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 1,
+      "b": 5,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-846650c16cfa8703",
+      "scene": "kilauea-lower-east-rift",
+      "a": 1,
+      "b": 5,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-b1440d85276d5caf",
+      "scene": "acadia-rocky-shore",
+      "a": 1,
+      "b": 5,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-774f7cf724769b94",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 0,
+      "b": 4,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-179db978d58e12b7",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 6,
+      "b": 7,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-650c0a842117d308",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 2,
+      "b": 7,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-52690e9bcb204d3b",
+      "scene": "yellowstone-morning-fog",
+      "a": 3,
+      "b": 5,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-f777b319426c4d5b",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 0,
+      "b": 2,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-14d5cccbb426c731",
+      "scene": "yosemite-waterfalls",
+      "a": 0,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    },
+    {
+      "id": "trial-7ebfc0d2932ac9c6",
+      "scene": "yellowstone-morning-fog",
+      "a": 2,
+      "b": 3,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "first",
+      "original": null
+    }
+  ],
+  "repeats": [
+    {
+      "id": "trial-6f961c60ca01a442",
+      "scene": "redwood-prairie-creek-flow",
+      "a": 0,
+      "b": 4,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "repeat",
+      "original": "trial-18c43003cecb0fb4"
+    },
+    {
+      "id": "trial-4d0838d843a0bcf0",
+      "scene": "redwood-revelation-trail-canopy",
+      "a": 3,
+      "b": 5,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "repeat",
+      "original": "trial-743b8ee85208f867"
+    },
+    {
+      "id": "trial-f010b732962fcf6a",
+      "scene": "yosemite-waterfalls",
+      "a": 0,
+      "b": 2,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "repeat",
+      "original": "trial-d9adb96f5a86e418"
+    },
+    {
+      "id": "trial-cc8f954472a8d525",
+      "scene": "redwood-prairie-logjams",
+      "a": 5,
+      "b": 6,
+      "left_is_a": false,
+      "split": "test",
+      "kind": "repeat",
+      "original": "trial-050c7a54739257ed"
+    },
+    {
+      "id": "trial-4b4e7b48d59cd799",
+      "scene": "grand-canyon-bright-angel-montage",
+      "a": 5,
+      "b": 6,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "repeat",
+      "original": "trial-c26af7b3e96f6af6"
+    },
+    {
+      "id": "trial-cf7b0d182710cd80",
+      "scene": "yellowstone-morning-fog",
+      "a": 0,
+      "b": 4,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "repeat",
+      "original": "trial-15bd2d1a4ba716bc"
+    },
+    {
+      "id": "trial-6695141dcfdecfec",
+      "scene": "redwood-prairie-creek-to-canopy",
+      "a": 1,
+      "b": 4,
+      "left_is_a": true,
+      "split": "test",
+      "kind": "repeat",
+      "original": "trial-86b2947b47903ec9"
+    },
+    {
+      "id": "trial-224e665e00af4fc6",
+      "scene": "yellowstone-lower-geyser-basin",
+      "a": 2,
+      "b": 3,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "repeat",
+      "original": "trial-cc65895e79af8a70"
+    },
+    {
+      "id": "trial-4b8cbb7ef93790ba",
+      "scene": "yellowstone-floodwater",
+      "a": 0,
+      "b": 4,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "repeat",
+      "original": "trial-03e5059bf8a0a36e"
+    },
+    {
+      "id": "trial-94f088b338596a88",
+      "scene": "acadia-rocky-shore",
+      "a": 0,
+      "b": 2,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "repeat",
+      "original": "trial-1affaa583f3acf8b"
+    },
+    {
+      "id": "trial-df9f6accaaa8fa82",
+      "scene": "pictured-rocks-lake-superior",
+      "a": 1,
+      "b": 5,
+      "left_is_a": true,
+      "split": "pool",
+      "kind": "repeat",
+      "original": "trial-0c61781c6de3b8de"
+    },
+    {
+      "id": "trial-b772acbc6036dbf3",
+      "scene": "kilauea-lower-east-rift",
+      "a": 0,
+      "b": 6,
+      "left_is_a": false,
+      "split": "pool",
+      "kind": "repeat",
+      "original": "trial-9ae682c7421ecc36"
+    }
+  ],
+  "recipe_revision": "montage-v3",
+  "audio_treatment": "shared-ambience-vs-music",
+  "design_id": "43378aba289f48a15947f9867b48885020031d1772d220e4bcf3474009654c80"
+}

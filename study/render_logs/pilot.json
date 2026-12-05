@@ -1,0 +1,92 @@
+[
+  {
+    "id": "creek",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 8671417,
+        "sha256": "eb5ce56e1a4a3f25855073af0a6f21e766c5fec94be9b5d457b56ff91205126c"
+      },
+      {
+        "variant": 1,
+        "bytes": 8671957,
+        "sha256": "fd661ea8104c0e53baf8cddbf20f807731e91579cb5cf40b73eeace738f194f2"
+      },
+      {
+        "variant": 2,
+        "bytes": 8849405,
+        "sha256": "6701dde2b2e4eb6632011ddc65c94061fb68d01f3baa556b663f3aaca9f9fa7f"
+      },
+      {
+        "variant": 3,
+        "bytes": 8849945,
+        "sha256": "c24dc16a21714e9ff48c822a9e56dab3a1183fc0274eabe94b1ec9e6539bb8f6"
+      },
+      {
+        "variant": 4,
+        "bytes": 11495739,
+        "sha256": "686eb091a2d26074c4747997389574cd4ebbcb23b4e91740ded8cb52258618cc"
+      },
+      {
+        "variant": 5,
+        "bytes": 11496279,
+        "sha256": "4b189d4b88ef7233fbfc9dec5cd512d51a2fe6db05f840bea97fac17a0ba928a"
+      },
+      {
+        "variant": 6,
+        "bytes": 11735174,
+        "sha256": "e3a52bb0297c8029e773e16ae0ce862c46b2bf20b888ccd798c20adb4c1ef1d6"
+      },
+      {
+        "variant": 7,
+        "bytes": 11735714,
+        "sha256": "c9f99a63f08308d0bef991aa1eb35c5c5d35232b5e3a223e84e1c34706dd8516"
+      }
+    ]
+  },
+  {
+    "id": "coastal-surf",
+    "variants": [
+      {
+        "variant": 0,
+        "bytes": 5105875,
+        "sha256": "6c902269337ddf9b5d6a08cbc3247786e06e9edd860f8637b2689f52ea7bb876"
+      },
+      {
+        "variant": 1,
+        "bytes": 5118622,
+        "sha256": "4c66484f507f89153aaccc3c0dd15df634abf2f7fc650810c6388a3533798cc3"
+      },
+      {
+        "variant": 2,
+        "bytes": 5315035,
+        "sha256": "a25198b6350489ce615bb19332b59652d05e7cab6f78a299fd3a7bff196afc30"
+      },
+      {
+        "variant": 3,
+        "bytes": 5327782,
+        "sha256": "babdf64b3793f3bc3b07c0b315ea3b03d854eb526f1186ceb6ca2426369f5ee6"
+      },
+      {
+        "variant": 4,
+        "bytes": 5671535,
+        "sha256": "7dcf32b109cedcd688e732fc4eb65a74944072ab5c1c62d42e12cd2fc7e7528f"
+      },
+      {
+        "variant": 5,
+        "bytes": 5684282,
+        "sha256": "3850c5957fc926ffa8d98f3d41641ab744fb387661c1947aab7c9a265ca136ba"
+      },
+      {
+        "variant": 6,
+        "bytes": 5817610,
+        "sha256": "e8b9620dae37bc0975af3d477de1cf7a74e085a6e26291504594b55239a7f456"
+      },
+      {
+        "variant": 7,
+        "bytes": 5830357,
+        "sha256": "5ed9ab980536216717a20325af531395ce50b7b9be5dc5a179bc6d78eafa05f5"
+      }
+    ]
+  }
+]
