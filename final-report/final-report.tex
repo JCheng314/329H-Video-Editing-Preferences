@@ -156,13 +156,20 @@ The interface allowed seeking and speed changes. Playing both 12-second clips in
 
 The fitted model assigns higher utility to the slow recipe, vivid color, and location sound separately. Because all eight combinations are available in every scene, choosing the favored level of each factor always returns the same top edit. Even the small positive saturation weight is enough to select vivid. Two query policies can agree on this recommendation while assigning quite different probabilities to the pairwise choices, because the signs determine the best settings while the magnitudes affect the predicted probabilities. The present study measured probabilities on specified pairs. It did not observe whether I would accept the highest-ranked version from a menu of all eight.
 
-A follow-up could compare two ways to spend the next question. Suppose the assistant's two leading edits differ only in pacing. A comparison between those edits might directly settle which one to recommend. A soundtrack comparison might reduce uncertainty about the model more, yet leave those leading edits in the same order. A decision-focused policy values answers by how much they can improve the recommendation \citep{viappiani2010}. To evaluate that approach, viewers could first answer an equal number of queries under either policy and then select their preferred final cut on separate source footage. Agreement with that final choice and the time taken to reach it would measure two practical costs that offline log loss does not capture.
-
 \section{Conclusion}
 
 In this replay, choosing queries for their information about three shared weights did little to improve predictions. Location sound was chosen more often in the learning scenes, while music was chosen in three quarters of the eligible held-out pairs. The study protocol and archived judgments make it possible to test new query rules against that same transfer problem.
 
-The next experiment should separate the editing decisions that are bundled here. Holding the selected moments fixed while varying cut rate would isolate pacing. Comparing location sound alone, the same sound with music added, and music alone across several tracks would separate the value of ambience from the appeal of a particular excerpt. Repeating these comparisons across independent source groups and viewers would show whether the soundtrack reversal recurs. Finally, allowing viewers to report that two cuts are equally suitable would test whether a difficult query reflects uncertainty about the edit or simply a lack of preference \citep{biyik2020}.
+\section{Future Work}\label{sec:future-work}
+
+\paragraph{Recruit more participants and diversify the material.}
+Does the shift toward music recur across viewers and scenes? Recruit more viewers and sample footage from several independent sources, with multiple instrumental tracks. Give each viewer a few shared comparisons and a balanced subset of the rest. The shared pairs reveal how tastes differ on identical footage, and new scenes test how well each viewer's preferences transfer.
+
+\paragraph{Expand and isolate editing choices.}
+Vary the cut rate while keeping the selected moments and their order fixed. For sound, compare location sound alone, the same sound with music added, and music alone across several tracks. This would separate the value of keeping the ambience from the appeal of a particular excerpt. The same design could then test transitions.
+
+\paragraph{Define suitable pairs for complex scenes.}
+Start with an editorial goal, such as emphasizing motion, and construct two plausible cuts. Vary one factor to isolate a preference or two to expose a trade-off. Pilot whether viewers notice the difference, repeat their choice, or find both cuts equally suitable \citep{biyik2020}. If the two leading edits differ only in pacing, asking about that pair could settle the recommendation more directly than asking about sound \citep{viappiani2010}. Test this rule against D-optimal selection at equal budgets. On new footage, measure how often each policy recommends the viewer's favorite of all eight edits and how long the comparisons take.
 
 \paragraph{Acknowledgment.}
 Claude reviewed the manuscript and study materials. Codex assisted with revisions and reproducibility checks.
